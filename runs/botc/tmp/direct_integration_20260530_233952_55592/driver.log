@@ -1,0 +1,41 @@
+2026-05-30T23:39:52 TARGET_CONNECTED pos=None
+2026-05-30T23:39:52 BOTC_START /opt/anaconda3/bin/python -u -m botc --entry-flow direct --host localhost --port 25566 --username BotCD55592 --once --log-level DEBUG --timeout 10 --poll-timeout 0.10
+2026-05-30T23:39:53 BOTC_ENTRY_OK
+2026-05-30T23:39:54 INITIAL_POSITION (6.5, -60.0, -1.5)
+2026-05-30T23:39:54 SEND debug on
+2026-05-30T23:39:54 SEND show_logs on
+2026-05-30T23:39:54 SEND status
+2026-05-30T23:39:54 SEND list
+2026-05-30T23:39:54 SEND inventory_items
+2026-05-30T23:39:54 SEND slot 0
+2026-05-30T23:39:54 SEND use
+2026-05-30T23:39:54 SEND command give BotCD55592 minecraft:diamond_helmet 1
+2026-05-30T23:39:55 SEND inventory_items
+2026-05-30T23:39:55 SEND wear_armor minecraft:diamond_helmet helmet
+2026-05-30T23:39:55 SEND goto 7.500 -60.000 -1.500 0.55
+2026-05-30T23:39:59 SEND status
+2026-05-30T23:39:59 SEND stop
+2026-05-30T23:39:59 SEND command setblock 8 -60 -2 minecraft:stone
+2026-05-30T23:40:00 SEND command setblock 8 -59 -2 minecraft:air
+2026-05-30T23:40:00 SEND command setblock 8 -58 -2 minecraft:air
+2026-05-30T23:40:01 SEND goto 8.500 -59.000 -1.500 0.45
+2026-05-30T23:40:11 SEND status
+2026-05-30T23:40:11 SEND stop
+2026-05-30T23:40:11 SEND follow BotCT55592 2.0
+2026-05-30T23:40:11 FOLLOW_ENTITY_ID 14826
+2026-05-30T23:40:11 TARGET_MOVE pos=(-2.5, -60.0, -7.5)
+2026-05-30T23:40:15 SEND stop
+2026-05-30T23:40:15 SEND follow_entity 14826 2.0
+2026-05-30T23:40:18 SEND stop
+2026-05-30T23:40:18 SEND pve BotCT55592
+2026-05-30T23:40:20 SEND stop
+2026-05-30T23:40:20 SEND cpvp BotCT55592
+2026-05-30T23:40:22 SEND stop
+2026-05-30T23:40:22 SEND create_bot BotCS55592 Owner
+2026-05-30T23:40:23 SEND squad create sq55592 BotCS55592
+2026-05-30T23:40:23 SEND squad status sq55592
+2026-05-30T23:40:23 SEND squad pve sq55592 guard:BotCD55592 radius:8
+2026-05-30T23:40:25 SEND squad stop sq55592
+2026-05-30T23:40:25 SEND squad disband sq55592
+2026-05-30T23:40:25 SEND spuad status typo
+2026-05-30T23:40:25 SEND shutdown

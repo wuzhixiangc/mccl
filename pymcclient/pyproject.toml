@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pymcclient"
+version = "0.1.0"
+description = "A Python Minecraft Java Edition protocol client framework."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "pymcclient contributors" }
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Games/Entertainment",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = [
+  "cryptography>=42",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8"
+]
+compute = [
+  "jpype1>=1.5"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pymcclient"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/pymcclient/data/blocks_1_21_11.json" = "pymcclient/data/blocks_1_21_11.json"
+"src/pymcclient/data/items_1_21_11.json" = "pymcclient/data/items_1_21_11.json"
+"src/pymcclient/data/entities_1_21_11.json" = "pymcclient/data/entities_1_21_11.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

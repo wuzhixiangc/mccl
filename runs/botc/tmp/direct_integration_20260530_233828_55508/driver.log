@@ -1,0 +1,28 @@
+2026-05-30T23:38:28 TARGET_CONNECTED pos=None
+2026-05-30T23:38:28 BOTC_START /opt/anaconda3/bin/python -u -m botc --entry-flow direct --host localhost --port 25566 --username BotCD55508 --once --log-level DEBUG --timeout 10 --poll-timeout 0.10
+2026-05-30T23:38:29 BOTC_ENTRY_OK
+2026-05-30T23:38:29 SEND debug on
+2026-05-30T23:38:29 SEND show_logs on
+2026-05-30T23:38:29 SEND status
+2026-05-30T23:38:29 SEND list
+2026-05-30T23:38:29 SEND inventory_items
+2026-05-30T23:38:30 SEND slot 0
+2026-05-30T23:38:30 SEND use
+2026-05-30T23:38:30 SEND command give BotCD55508 minecraft:diamond_helmet 1
+2026-05-30T23:38:31 SEND inventory_items
+2026-05-30T23:38:31 SEND wear_armor minecraft:diamond_helmet helmet
+2026-05-30T23:38:31 SEND follow BotCT55508 2.0
+2026-05-30T23:38:39 TARGET_MOVE pos=(11.5, -60.0, 8.5)
+2026-05-30T23:38:43 SEND stop
+2026-05-30T23:38:43 SEND pve BotCT55508
+2026-05-30T23:38:45 SEND stop
+2026-05-30T23:38:45 SEND cpvp BotCT55508
+2026-05-30T23:38:47 SEND stop
+2026-05-30T23:38:47 SEND create_bot BotCS55508 Owner
+2026-05-30T23:38:48 SEND squad create sq55508 BotCS55508
+2026-05-30T23:38:48 SEND squad status sq55508
+2026-05-30T23:38:48 SEND squad pve sq55508 guard:BotCD55508 radius:8
+2026-05-30T23:38:50 SEND squad stop sq55508
+2026-05-30T23:38:50 SEND squad disband sq55508
+2026-05-30T23:38:50 SEND spuad status typo
+2026-05-30T23:38:50 SEND shutdown

@@ -1,0 +1,1324 @@
+2026-05-31 01:08:15,857 INFO botc.minecraft: type 'op <playername>' in this terminal to allow history/system commands
+2026-05-31 01:08:15,857 DEBUG botc.minecraft: starting session host=localhost port=25566 username=Root60895 menu_slot=13 hotbar_slot=3 timeout=10.0
+2026-05-31 01:08:15,857 INFO botc.minecraft: connecting to localhost:25566 as Root60895
+2026-05-31 01:08:15,967 INFO botc.minecraft: connected
+2026-05-31 01:08:15,968 INFO botc.minecraft: using direct entry flow; skipping /login, hotbar item, and menu click
+2026-05-31 01:08:15,968 DEBUG botc.minecraft: set client poll timeout to 0.100s
+2026-05-31 01:08:15,968 INFO botc.minecraft: 用法: 游戏内输入 !chat <消息> 让 AI 公开回复；!tell <消息> 让 AI 私聊回复。
+2026-05-31 01:08:15,968 INFO botc.minecraft: 用法: 终端输入 chat <消息> 由 root bot 公开发言；tell <玩家> <消息> 由 root bot 私聊。
+2026-05-31 01:08:15,968 INFO botc.minecraft: entry flow complete; listening for !chat and !tell
+2026-05-31 01:08:16,535 INFO botc.minecraft: server switch detected
+2026-05-31 01:08:16,539 DEBUG botc.minecraft: extracted 2 text(s) from raw packet system_chat payload=38
+2026-05-31 01:08:16,540 DEBUG botc.minecraft: chat packet RawPacket yielded 2 text candidate(s)
+2026-05-31 01:08:16,541 DEBUG botc.minecraft: chat candidate: === Welcome to Skyblock! ===
+2026-05-31 01:08:16,541 DEBUG botc.minecraft: parse command found no command in text==== Welcome to Skyblock! ===
+2026-05-31 01:08:16,541 DEBUG botc.minecraft: ignored non-command text containing bang: === Welcome to Skyblock! ===
+2026-05-31 01:08:16,541 DEBUG botc.minecraft: chat candidate: "=== Welcome to Skyblock! ===
+2026-05-31 01:08:16,542 DEBUG botc.minecraft: parse command found no command in text="=== Welcome to Skyblock! ===
+2026-05-31 01:08:16,542 DEBUG botc.minecraft: ignored non-command text containing bang: "=== Welcome to Skyblock! ===
+2026-05-31 01:08:16,543 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:08:16,543 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 01:08:16,543 DEBUG botc.minecraft: chat candidate: ;Thi
+2026-05-31 01:08:16,544 DEBUG botc.minecraft: parse command found no command in text=;Thi
+2026-05-31 01:08:16,544 DEBUG botc.minecraft: chat candidate: This server uses a separate void dimension for skyblock.
+2026-05-31 01:08:16,544 DEBUG botc.minecraft: parse command found no command in text=This server uses a separate void dimension for skyblock.
+2026-05-31 01:08:16,544 DEBUG botc.minecraft: chat candidate: server uses a separate void dime
+2026-05-31 01:08:16,544 DEBUG botc.minecraft: parse command found no command in text=server uses a separate void dime
+2026-05-31 01:08:16,545 DEBUG botc.minecraft: chat candidate: uses a separate void dimension f
+2026-05-31 01:08:16,545 DEBUG botc.minecraft: parse command found no command in text=uses a separate void dimension f
+2026-05-31 01:08:16,545 DEBUG botc.minecraft: chat candidate: a separate void dimension for sk
+2026-05-31 01:08:16,545 DEBUG botc.minecraft: parse command found no command in text=a separate void dimension for sk
+2026-05-31 01:08:16,545 DEBUG botc.minecraft: chat candidate: separate void dimension for skyb
+2026-05-31 01:08:16,546 DEBUG botc.minecraft: parse command found no command in text=separate void dimension for skyb
+2026-05-31 01:08:16,546 DEBUG botc.minecraft: chat candidate: ;This server uses a separate void dimension for skyblock.
+2026-05-31 01:08:16,546 DEBUG botc.minecraft: parse command found no command in text=;This server uses a separate void dimension for skyblock.
+2026-05-31 01:08:16,547 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:08:16,547 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 01:08:16,547 DEBUG botc.minecraft: chat candidate: ;Use
+2026-05-31 01:08:16,547 DEBUG botc.minecraft: parse command found no command in text=;Use
+2026-05-31 01:08:16,548 DEBUG botc.minecraft: chat candidate: Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,548 DEBUG botc.minecraft: parse command found no command in text=Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,548 DEBUG botc.minecraft: ignored non-command text containing bang: Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,549 DEBUG botc.minecraft: chat candidate: /island create <name> to s
+2026-05-31 01:08:16,549 DEBUG botc.minecraft: parse command found no command in text=/island create <name> to s
+2026-05-31 01:08:16,549 DEBUG botc.minecraft: chat candidate: island create <name> to start your adventure
+2026-05-31 01:08:16,549 DEBUG botc.minecraft: parse command found no command in text=island create <name> to start your adventure
+2026-05-31 01:08:16,550 DEBUG botc.minecraft: chat candidate: create <name> to start your a
+2026-05-31 01:08:16,550 DEBUG botc.minecraft: parse command found no command in text=create <name> to start your a
+2026-05-31 01:08:16,550 DEBUG botc.minecraft: chat candidate: <name> to start your adventur
+2026-05-31 01:08:16,551 DEBUG botc.minecraft: parse command found no command in text=<name> to start your adventur
+2026-05-31 01:08:16,551 DEBUG botc.minecraft: chat candidate: ;Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,551 DEBUG botc.minecraft: parse command found no command in text=;Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,552 DEBUG botc.minecraft: ignored non-command text containing bang: ;Use /island create <name> to start your adventure!
+2026-05-31 01:08:16,552 INFO botc.minecraft: queued console command debug on
+2026-05-31 01:08:16,553 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=44
+2026-05-31 01:08:16,554 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 01:08:16,554 DEBUG botc.minecraft: chat candidate: (You
+2026-05-31 01:08:16,554 DEBUG botc.minecraft: parse command found no command in text=(You
+2026-05-31 01:08:16,555 DEBUG botc.minecraft: chat candidate: You can create up to 3 islands.
+2026-05-31 01:08:16,555 DEBUG botc.minecraft: parse command found no command in text=You can create up to 3 islands.
+2026-05-31 01:08:16,555 DEBUG botc.minecraft: chat candidate: can create up to 3 islands
+2026-05-31 01:08:16,555 DEBUG botc.minecraft: parse command found no command in text=can create up to 3 islands
+2026-05-31 01:08:16,555 DEBUG botc.minecraft: chat candidate: (You can create up to 3 islands.
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: parse command found no command in text=(You can create up to 3 islands.
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: dequeued bot action !debug sender=None remaining_actions=0
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: executing bot action !debug args=on
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: execute_bot_action kind=debug parsed_args=['on']
+2026-05-31 01:08:16,556 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:16,557 INFO botc.minecraft: movement debug debug toggled enabled=True
+2026-05-31 01:08:16,557 DEBUG botc.minecraft: bot action !debug completed in 0.001s result=Move debug enabled.
+2026-05-31 01:08:16,557 INFO botc.minecraft: console command debug result: Move debug enabled.
+2026-05-31 01:08:16,558 INFO botc.minecraft: movement debug task=None bot_pos=None target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=0 entities=players=0/0 [no tracked players] mapped_names=[]
+2026-05-31 01:08:16,558 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=50
+2026-05-31 01:08:16,558 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: chat candidate: .Use
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: parse command found no command in text=.Use
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: chat candidate: Use /island help to see all commands.
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: parse command found no command in text=Use /island help to see all commands.
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: chat candidate: /island help to see all co
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: parse command found no command in text=/island help to see all co
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: chat candidate: .Use /island help to see all commands.
+2026-05-31 01:08:16,559 DEBUG botc.minecraft: parse command found no command in text=.Use /island help to see all commands.
+2026-05-31 01:08:16,560 DEBUG botc.minecraft: server position sync previous=None position=(-8.5, -62.0, 9.5) grounded=False
+2026-05-31 01:08:16,561 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 01:08:16,561 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 01:08:17,566 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[Root60895,awndawd]
+2026-05-31 01:08:17,580 INFO botc.minecraft: queued console command show_logs on
+2026-05-31 01:08:17,615 DEBUG botc.minecraft: dequeued bot action !show_logs sender=None remaining_actions=0
+2026-05-31 01:08:17,615 DEBUG botc.minecraft: executing bot action !show_logs args=on
+2026-05-31 01:08:17,616 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:17,616 DEBUG botc.minecraft: execute_bot_action kind=show_logs parsed_args=['on']
+2026-05-31 01:08:17,617 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:17,617 INFO botc.minecraft: movement debug show_logs toggled enabled=True
+2026-05-31 01:08:17,618 DEBUG botc.minecraft: bot action !show_logs completed in 0.002s result=Task logs enabled.
+2026-05-31 01:08:17,618 INFO botc.minecraft: console command show_logs result: Task logs enabled.
+2026-05-31 01:08:18,616 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[Root60895,awndawd]
+2026-05-31 01:08:18,654 INFO botc.minecraft: queued console command create_rbot RBot60895
+2026-05-31 01:08:18,718 INFO botc.minecraft: create_bot debug dequeued sender=None message=RBot60895 remaining_actions=0
+2026-05-31 01:08:18,718 DEBUG botc.minecraft: dequeued bot action !create_rbot sender=None remaining_actions=0
+2026-05-31 01:08:18,719 DEBUG botc.minecraft: executing bot action !create_rbot args=RBot60895
+2026-05-31 01:08:18,719 INFO botc.minecraft: create_bot debug execute start sender=None message=RBot60895 prefix=console
+2026-05-31 01:08:18,719 DEBUG botc.minecraft: parsed args message=RBot60895 args=['RBot60895']
+2026-05-31 01:08:18,719 DEBUG botc.minecraft: create_bot debug parsed args sender=None argc=1 args=['RBot60895'] original=RBot60895
+2026-05-31 01:08:18,719 DEBUG botc.minecraft: create_bot debug validating name=RBot60895 owner= sender=None
+2026-05-31 01:08:18,720 DEBUG botc.minecraft: create_bot debug lock acquired key=rbot60895 owner_key= existing_bots=[] active_owners=[]
+2026-05-31 01:08:18,720 INFO botc.minecraft: create_bot debug registered managed bot name=RBot60895 owner= key=rbot60895 managed_count=1 active_owner_bot=None
+2026-05-31 01:08:18,720 DEBUG botc.minecraft: create_bot debug child start requested name=RBot60895 owner= existing_thread=False stop_set=False root_stop_set=False
+2026-05-31 01:08:18,720 INFO botc.minecraft: child bot RBot60895 connecting to localhost:25566 for owner 
+2026-05-31 01:08:18,721 DEBUG botc.minecraft: create_bot debug child thread started name=RBot60895 owner= thread=botc-child-RBot60895 alive=True
+2026-05-31 01:08:18,721 INFO botc.minecraft: create_bot debug start returned name=RBot60895 owner= ready=False last_error=none thread_alive=True
+2026-05-31 01:08:18,721 INFO botc.minecraft: created managed bot name=RBot60895 owner= operator_only=True
+2026-05-31 01:08:18,721 DEBUG botc.minecraft: bot action !create_rbot completed in 0.003s result=Created operator bot RBot60895. Use !ctrl_bot RBot60895 <operation>.
+2026-05-31 01:08:18,722 INFO botc.minecraft: console command create_rbot result: Created operator bot RBot60895. Use !ctrl_bot RBot60895 <operation>.
+2026-05-31 01:08:18,824 INFO botc.minecraft: child bot RBot60895 connected
+2026-05-31 01:08:18,825 INFO botc.minecraft: child bot RBot60895 using direct entry flow; skipping login/menu
+2026-05-31 01:08:18,825 DEBUG botc.minecraft: set client poll timeout to 0.100s
+2026-05-31 01:08:18,826 INFO botc.minecraft: child bot RBot60895 entry flow complete
+2026-05-31 01:08:18,924 DEBUG botc.minecraft: remembered outbound echo guard entries=1 text=RBot60895: ready.
+2026-05-31 01:08:18,924 DEBUG botc.minecraft: sending reply kind=ctrl_bot target= len=17 text=RBot60895: ready.
+2026-05-31 01:08:18,925 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:08:18,928 INFO botc.minecraft: queued console command ctrl_bot RBot60895 debug on
+2026-05-31 01:08:19,026 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:08:19,026 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60895 debug on
+2026-05-31 01:08:19,026 DEBUG botc.minecraft: parsed args message=RBot60895 debug on args=['RBot60895', 'debug', 'on']
+2026-05-31 01:08:19,026 INFO botc.minecraft: queued child bot action bot=RBot60895 owner= op=debug args=on queue_size=1 ready=True last_error=none
+2026-05-31 01:08:19,027 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60895 op=debug sender=None
+2026-05-31 01:08:19,027 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued debug for RBot60895.
+2026-05-31 01:08:19,027 INFO botc.minecraft: console command ctrl_bot result: Queued debug for RBot60895.
+2026-05-31 01:08:19,028 INFO botc.minecraft: executing child bot action bot=RBot60895 owner= op=debug args=on
+2026-05-31 01:08:19,029 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:19,029 DEBUG botc.minecraft: execute_bot_action kind=debug parsed_args=['on']
+2026-05-31 01:08:19,029 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:19,029 INFO botc.minecraft: movement debug debug toggled enabled=True
+2026-05-31 01:08:19,030 INFO botc.minecraft: completed child bot action bot=RBot60895 op=debug elapsed=0.001s result=Move debug enabled.
+2026-05-31 01:08:19,030 INFO botc.minecraft: movement debug task=None bot_pos=None target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=0 entities=players=0/0 [no tracked players] mapped_names=[]
+2026-05-31 01:08:19,129 DEBUG botc.minecraft: remembered outbound echo guard entries=2 text=RBot60895: Move debug enabled.
+2026-05-31 01:08:19,129 DEBUG botc.minecraft: sending reply kind=debug target=None len=30 text=RBot60895: Move debug enabled.
+2026-05-31 01:08:19,130 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:08:19,142 INFO botc.minecraft: queued console command ctrl_bot RBot60895 show_logs on
+2026-05-31 01:08:19,231 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:08:19,232 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60895 show_logs on
+2026-05-31 01:08:19,232 DEBUG botc.minecraft: parsed args message=RBot60895 show_logs on args=['RBot60895', 'show_logs', 'on']
+2026-05-31 01:08:19,233 INFO botc.minecraft: queued child bot action bot=RBot60895 owner= op=show_logs args=on queue_size=1 ready=True last_error=none
+2026-05-31 01:08:19,233 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60895 op=show_logs sender=None
+2026-05-31 01:08:19,233 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued show_logs for RBot60895.
+2026-05-31 01:08:19,234 INFO botc.minecraft: console command ctrl_bot result: Queued show_logs for RBot60895.
+2026-05-31 01:08:19,234 INFO botc.minecraft: executing child bot action bot=RBot60895 owner= op=show_logs args=on
+2026-05-31 01:08:19,235 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:19,235 DEBUG botc.minecraft: execute_bot_action kind=show_logs parsed_args=['on']
+2026-05-31 01:08:19,235 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:08:19,236 INFO botc.minecraft: movement debug show_logs toggled enabled=True
+2026-05-31 01:08:19,236 INFO botc.minecraft: completed child bot action bot=RBot60895 op=show_logs elapsed=0.001s result=Task logs enabled.
+2026-05-31 01:08:19,335 DEBUG botc.minecraft: remembered outbound echo guard entries=3 text=RBot60895: Task logs enabled.
+2026-05-31 01:08:19,335 DEBUG botc.minecraft: sending reply kind=show_logs target=None len=29 text=RBot60895: Task logs enabled.
+2026-05-31 01:08:19,336 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:08:19,373 DEBUG botc.minecraft: extracted 24 text(s) from raw packet system_chat payload=286
+2026-05-31 01:08:19,374 DEBUG botc.minecraft: chat packet RawPacket yielded 24 text candidate(s)
+2026-05-31 01:08:19,374 DEBUG botc.minecraft: chat candidate: with
+2026-05-31 01:08:19,374 DEBUG botc.minecraft: parse command found no command in text=with
+2026-05-31 01:08:19,374 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:19,374 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:19,375 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:19,375 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:19,375 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:19,375 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:19,375 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:19,376 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:19,376 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:19,376 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:19,376 DEBUG botc.minecraft: chat candidate: /tell RBot60895
+2026-05-31 01:08:19,377 DEBUG botc.minecraft: parse command found no command in text=/tell RBot60895
+2026-05-31 01:08:19,377 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:19,377 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:19,377 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:19,378 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:19,378 DEBUG botc.minecraft: chat candidate: RBot60895
+2026-05-31 01:08:19,378 DEBUG botc.minecraft: parse command found no command in text=RBot60895
+2026-05-31 01:08:19,378 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:19,378 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:19,379 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:19,379 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:19,379 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:19,379 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:19,379 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:19,380 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:19,380 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:19,380 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:19,380 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:19,381 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:19,381 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:19,381 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:19,381 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:19,381 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:19,382 DEBUG botc.minecraft: chat candidate: color
+2026-05-31 01:08:19,382 DEBUG botc.minecraft: parse command found no command in text=color
+2026-05-31 01:08:19,382 DEBUG botc.minecraft: chat candidate: yellow
+2026-05-31 01:08:19,382 DEBUG botc.minecraft: parse command found no command in text=yellow
+2026-05-31 01:08:19,382 DEBUG botc.minecraft: chat candidate: transl
+2026-05-31 01:08:19,383 DEBUG botc.minecraft: parse command found no command in text=transl
+2026-05-31 01:08:19,383 DEBUG botc.minecraft: chat candidate: translate
+2026-05-31 01:08:19,383 DEBUG botc.minecraft: parse command found no command in text=translate
+2026-05-31 01:08:19,383 DEBUG botc.minecraft: chat candidate: multiplayer.player.joined
+2026-05-31 01:08:19,383 DEBUG botc.minecraft: parse command found no command in text=multiplayer.player.joined
+2026-05-31 01:08:19,384 INFO botc.minecraft: child bot RBot60895 server switch detected
+2026-05-31 01:08:19,385 DEBUG botc.minecraft: extracted 2 text(s) from raw packet system_chat payload=38
+2026-05-31 01:08:19,386 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:08:19,387 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:08:19,389 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=44
+2026-05-31 01:08:19,389 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=50
+2026-05-31 01:08:19,391 DEBUG botc.minecraft: server position sync previous=None position=(9.5, -60.0, 9.5) grounded=False
+2026-05-31 01:08:19,391 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=275
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: chat packet RawPacket yielded 21 text candidate(s)
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: chat candidate: RBot60895: ready.
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: ready. incoming=RBot60895: ready.
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: ignored outbound echo: RBot60895: ready.
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:19,392 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: chat candidate: /tell Root60895
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=/tell Root60895
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:19,393 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: chat candidate: Root60895
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: parse command found no command in text=Root60895
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:19,394 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:19,395 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: chat candidate: ?5ac\~f
+2026-05-31 01:08:19,396 DEBUG botc.minecraft: parse command found no command in text=?5ac\~f
+2026-05-31 01:08:19,397 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=288
+2026-05-31 01:08:19,397 DEBUG botc.minecraft: chat packet RawPacket yielded 21 text candidate(s)
+2026-05-31 01:08:19,397 DEBUG botc.minecraft: chat candidate: RBot60895: Move debug enabled.
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: Move debug enabled. incoming=RBot60895: Move debug enabled.
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: ignored outbound echo: RBot60895: Move debug enabled.
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:19,398 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: /tell Root60895
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: parse command found no command in text=/tell Root60895
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:19,399 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: Root60895
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=Root60895
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:19,400 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: chat candidate: ?5ac\~f
+2026-05-31 01:08:19,401 DEBUG botc.minecraft: parse command found no command in text=?5ac\~f
+2026-05-31 01:08:19,402 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=287
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat packet RawPacket yielded 21 text candidate(s)
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat candidate: RBot60895: Task logs enabled.
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: Task logs enabled. incoming=RBot60895: Task logs enabled.
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: ignored outbound echo: RBot60895: Task logs enabled.
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:19,403 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: chat candidate: /tell Root60895
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: parse command found no command in text=/tell Root60895
+2026-05-31 01:08:19,404 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: Root60895
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=Root60895
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:19,405 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: chat candidate: ?5ac\~f
+2026-05-31 01:08:19,406 DEBUG botc.minecraft: parse command found no command in text=?5ac\~f
+2026-05-31 01:08:19,418 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=275
+2026-05-31 01:08:19,418 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=288
+2026-05-31 01:08:19,419 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=287
+2026-05-31 01:08:19,619 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:20,065 INFO botc.minecraft: movement debug task=None bot_pos=(9.5, -60.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:20,384 INFO botc.minecraft: queued console command ctrl_bot RBot60895 goto 9.500 -60.000 4.500 0.45
+2026-05-31 01:08:20,414 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:08:20,415 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60895 goto 9.500 -60.000 4.500 0.45
+2026-05-31 01:08:20,415 DEBUG botc.minecraft: parsed args message=RBot60895 goto 9.500 -60.000 4.500 0.45 args=['RBot60895', 'goto', '9.500', '-60.000', '4.500', '0.45']
+2026-05-31 01:08:20,415 INFO botc.minecraft: queued child bot action bot=RBot60895 owner= op=goto args=9.500 -60.000 4.500 0.45 queue_size=1 ready=True last_error=none
+2026-05-31 01:08:20,415 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60895 op=goto sender=None
+2026-05-31 01:08:20,416 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued goto for RBot60895.
+2026-05-31 01:08:20,416 INFO botc.minecraft: console command ctrl_bot result: Queued goto for RBot60895.
+2026-05-31 01:08:20,422 INFO botc.minecraft: executing child bot action bot=RBot60895 owner= op=goto args=9.500 -60.000 4.500 0.45
+2026-05-31 01:08:20,422 DEBUG botc.minecraft: parsed args message=9.500 -60.000 4.500 0.45 args=['9.500', '-60.000', '4.500', '0.45']
+2026-05-31 01:08:20,423 DEBUG botc.minecraft: execute_bot_action kind=goto parsed_args=['9.500', '-60.000', '4.500', '0.45']
+2026-05-31 01:08:20,423 DEBUG botc.minecraft: parsed args message=9.500 -60.000 4.500 0.45 args=['9.500', '-60.000', '4.500', '0.45']
+2026-05-31 01:08:20,423 INFO botc.minecraft: completed child bot action bot=RBot60895 op=goto elapsed=0.001s result=Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,423 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:20,424 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,425 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,426 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,426 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,426 DEBUG botc.minecraft: remembered outbound echo guard entries=4 text=RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,427 DEBUG botc.minecraft: sending reply kind=goto target=None len=44 text=RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,427 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:08:20,428 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,428 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,429 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,429 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,430 DEBUG botc.minecraft: extracted 23 text(s) from raw packet player_chat payload=302
+2026-05-31 01:08:20,431 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,431 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,431 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,432 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,432 DEBUG botc.minecraft: extracted 23 text(s) from raw packet player_chat payload=302
+2026-05-31 01:08:20,432 DEBUG botc.minecraft: chat packet RawPacket yielded 23 text candidate(s)
+2026-05-31 01:08:20,432 DEBUG botc.minecraft: chat candidate: RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,432 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: Goto target set to 9.5 -60.0 4.5. incoming=RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: ignored outbound echo: RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: chat candidate: Goto target set to 9.5 -60.0 4.5
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: Goto target set to 9.5 -60.0 4.5. incoming=Goto target set to 9.5 -60.0 4.5
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: ignored outbound echo: Goto target set to 9.5 -60.0 4.5
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:20,433 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: chat candidate: /tell Root60895
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: parse command found no command in text=/tell Root60895
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:20,434 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: chat candidate: Root60895
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: parse command found no command in text=Root60895
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:20,435 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:20,436 DEBUG botc.minecraft: chat candidate: ?5ac\~f
+2026-05-31 01:08:20,437 DEBUG botc.minecraft: parse command found no command in text=?5ac\~f
+2026-05-31 01:08:20,437 DEBUG botc.minecraft: chat candidate: ,RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,437 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: Goto target set to 9.5 -60.0 4.5. incoming=,RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,437 DEBUG botc.minecraft: ignored outbound echo: ,RBot60895: Goto target set to 9.5 -60.0 4.5.
+2026-05-31 01:08:20,465 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,466 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,467 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,467 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,515 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,516 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,516 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,517 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,524 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,524 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,525 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,525 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,526 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,526 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,527 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,527 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,574 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,575 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,576 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,577 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,578 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,578 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,580 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,580 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,616 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,616 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,617 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,618 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,719 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:20,720 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,720 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,721 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,722 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,815 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,816 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,817 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,817 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,874 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,874 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,875 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,875 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,877 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,877 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,879 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,879 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,915 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,916 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,917 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,917 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,924 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,924 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,925 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,925 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,927 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,927 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,928 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,929 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,966 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,966 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:20,967 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:20,967 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,070 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,070 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,072 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,073 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,116 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,116 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,117 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,118 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,175 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,175 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,176 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,177 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,178 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,179 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,180 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,180 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,215 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,216 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,217 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,217 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,315 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,316 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,317 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,317 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,374 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,375 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,376 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,376 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,462 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:21,463 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,464 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,465 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,465 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,567 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,568 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,569 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,569 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,573 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,573 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,574 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,575 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,576 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,577 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,577 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,578 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,613 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,614 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,615 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,615 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,717 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,717 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,718 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,719 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,722 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:21,723 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,724 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,725 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,725 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,726 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,726 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,727 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,728 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,766 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,766 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,767 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,768 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,815 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,816 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,816 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,817 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,916 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,916 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,918 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,918 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,924 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,924 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,925 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,926 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,927 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,928 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,929 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,929 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,965 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,966 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:21,967 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:21,967 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,015 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,016 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,017 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,017 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,073 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,074 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,075 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,076 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,077 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,078 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,079 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,079 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,115 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,115 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,116 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,117 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,165 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,166 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,167 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,167 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,214 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,215 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,216 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,217 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,264 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,264 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,265 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,266 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,316 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,316 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,317 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,317 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,365 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,366 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,367 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,367 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,371 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,372 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,374 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,374 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,415 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,416 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,417 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,417 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,462 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:22,464 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,465 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,466 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,466 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,515 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,516 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,517 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,518 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,565 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,566 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,567 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,567 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,615 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,616 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,617 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,617 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,716 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,716 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,717 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,717 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,814 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:22,816 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,816 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,817 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,818 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,915 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,916 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,917 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,917 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,924 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,924 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,925 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,925 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,926 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,927 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,928 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,928 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,966 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,966 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,967 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,967 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,976 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,976 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,977 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,977 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,978 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,978 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:22,979 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:22,980 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,016 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,016 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,017 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,018 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,024 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,025 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,025 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,026 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,028 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,028 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,029 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,030 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,064 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,064 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,065 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,066 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,073 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,074 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,075 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,075 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,076 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,076 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,077 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,078 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,112 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,112 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,114 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,115 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,119 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,120 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,121 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,122 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,123 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,124 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,125 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,125 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,166 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,167 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,168 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,168 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,174 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,175 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,176 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,177 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,178 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,178 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,179 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,179 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,213 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,213 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,214 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,214 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,221 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,222 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,224 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,224 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,226 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,226 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,227 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,227 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,266 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,266 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,267 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,267 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,274 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,275 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,276 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,276 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,278 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,278 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,279 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,279 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,315 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,316 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,317 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,317 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,323 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,324 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,326 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,326 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,328 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,328 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,329 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,329 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,365 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,366 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,367 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,367 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,374 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,375 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,376 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,376 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,415 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,416 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,417 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,417 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,424 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,424 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,425 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,425 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,427 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,427 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,428 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,429 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,464 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:23,466 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,466 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,467 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,468 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,524 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,524 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,526 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,526 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,528 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,529 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,529 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,530 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,564 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,565 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,566 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,566 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,669 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,669 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,670 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,671 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,724 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,725 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,726 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,726 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,727 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,728 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,729 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,729 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,766 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,766 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,767 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,767 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,821 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:23,824 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,824 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,825 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,826 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,827 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,827 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,828 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,829 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,865 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,866 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,867 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,867 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,916 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,917 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:23,918 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:23,918 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,015 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,016 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,017 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,017 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,066 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,066 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,067 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,067 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,165 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,166 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,167 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,168 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,216 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,216 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,217 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,217 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,265 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,266 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,267 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:24,268 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:24,862 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:26,446 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:26,447 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:26,449 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,449 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,450 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,451 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,452 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,453 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,454 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,454 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,455 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,455 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,456 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,456 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,457 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,458 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,458 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,459 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,460 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,460 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,461 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,461 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,462 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,462 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,463 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,463 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,464 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,464 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,464 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,464 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,466 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,466 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,466 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,466 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,467 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,468 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,468 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,469 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,469 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,469 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,470 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,470 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,470 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,470 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,471 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,471 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,471 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,472 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,472 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,472 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,473 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,473 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,473 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,473 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,474 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,474 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,475 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,475 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,475 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,475 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,476 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,476 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,476 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,477 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,477 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,477 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,478 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,478 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,478 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,478 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,479 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,479 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,479 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,480 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,480 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,480 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,481 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,481 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,482 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,482 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,483 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,483 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,483 INFO botc.minecraft: queued console command ctrl_bot RBot60895 status
+2026-05-31 01:08:26,483 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:08:26,484 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60895 status
+2026-05-31 01:08:26,484 DEBUG botc.minecraft: parsed args message=RBot60895 status args=['RBot60895', 'status']
+2026-05-31 01:08:26,484 INFO botc.minecraft: queued child bot action bot=RBot60895 owner= op=status args= queue_size=1 ready=True last_error=none
+2026-05-31 01:08:26,484 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60895 op=status sender=None
+2026-05-31 01:08:26,484 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued status for RBot60895.
+2026-05-31 01:08:26,484 INFO botc.minecraft: console command ctrl_bot result: Queued status for RBot60895.
+2026-05-31 01:08:26,484 INFO botc.minecraft: executing child bot action bot=RBot60895 owner= op=status args=
+2026-05-31 01:08:26,485 DEBUG botc.minecraft: parsed args message= args=[]
+2026-05-31 01:08:26,485 DEBUG botc.minecraft: execute_bot_action kind=status parsed_args=[]
+2026-05-31 01:08:26,485 INFO botc.minecraft: completed child bot action bot=RBot60895 op=status elapsed=0.001s result=BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,485 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,486 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,486 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,486 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,486 DEBUG botc.minecraft: remembered outbound echo guard entries=5 text=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,487 DEBUG botc.minecraft: sending reply kind=status target=None len=98 text=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,487 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:08:26,487 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,487 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,488 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,488 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,488 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,488 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,489 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,489 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,490 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,490 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,490 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,490 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,491 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,491 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,491 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,491 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,492 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,492 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,492 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,492 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,493 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,493 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,494 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,494 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,495 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,495 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,495 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,495 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,496 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,496 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,497 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,497 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,497 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,497 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,498 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,498 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,498 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,498 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,499 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,499 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,499 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,499 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,500 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,500 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,501 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,501 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,502 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,502 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,502 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,502 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,503 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,503 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,503 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,503 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,504 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,504 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,504 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,504 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,505 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,505 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,506 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,506 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,506 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,507 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,507 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,507 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,508 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,508 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,508 DEBUG botc.minecraft: extracted 61 text(s) from raw packet player_chat payload=356
+2026-05-31 01:08:26,508 DEBUG botc.minecraft: chat packet RawPacket yielded 61 text candidate(s)
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: chat candidate: bRBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=bRBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: ignored outbound echo: bRBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: chat candidate: RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: ignored outbound echo: RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: chat candidate: Bot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=N
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=Bot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=N
+2026-05-31 01:08:26,509 DEBUG botc.minecraft: ignored outbound echo: Bot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=N
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: chat candidate: ot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=ot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: ignored outbound echo: ot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: chat candidate: 0895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotba
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=0895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotba
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: ignored outbound echo: 0895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotba
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: chat candidate: 895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: ignored outbound echo: 895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20
+2026-05-31 01:08:26,510 DEBUG botc.minecraft: chat candidate: 95: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=95: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: ignored outbound echo: 95: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: chat candidate: 5: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=5: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: ignored outbound echo: 5: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: chat candidate: : BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: ignored outbound echo: : BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: chat candidate: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,511 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: ignored outbound echo: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inven
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: chat candidate: BotC pos=(9.5, -60.0, 9.5) hp=20
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=BotC pos=(9.5, -60.0, 9.5) hp=20
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: ignored outbound echo: BotC pos=(9.5, -60.0, 9.5) hp=20
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: chat candidate: otC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=otC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,512 DEBUG botc.minecraft: ignored outbound echo: otC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: chat candidate: pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: ignored outbound echo: pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: chat candidate: pos=(9.5, -60.0, 9.5) hp=20.0 fo
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=pos=(9.5, -60.0, 9.5) hp=20.0 fo
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: ignored outbound echo: pos=(9.5, -60.0, 9.5) hp=20.0 fo
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: chat candidate: (9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,513 DEBUG botc.minecraft: ignored outbound echo: (9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: chat candidate: 9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: ignored outbound echo: 9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: chat candidate: .5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: ignored outbound echo: .5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: chat candidate: 5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,514 DEBUG botc.minecraft: ignored outbound echo: 5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: chat candidate: , -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: ignored outbound echo: , -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: chat candidate: -60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=-60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: ignored outbound echo: -60.0, 9.5) hp=20.0 food=20 hotbar=0 invent
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: chat candidate: -60.0, 9.5) hp=20.0 food=20 hotb
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=-60.0, 9.5) hp=20.0 food=20 hotb
+2026-05-31 01:08:26,515 DEBUG botc.minecraft: ignored outbound echo: -60.0, 9.5) hp=20.0 food=20 hotb
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: chat candidate: 60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: ignored outbound echo: 60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: chat candidate: 0.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=0.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: ignored outbound echo: 0.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: chat candidate: .0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: ignored outbound echo: .0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wi
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: chat candidate: 0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,516 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: ignored outbound echo: 0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: chat candidate: , 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: ignored outbound echo: , 9.5) hp=20.0 food=20 hotbar=0 inventory=0 wind
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: chat candidate: 9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: ignored outbound echo: 9.5) hp=20.0 food=20 hotbar=0 inventory=0 w
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: chat candidate: 9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: ignored outbound echo: 9.5) hp=20.0 food=20 hotbar=0 in
+2026-05-31 01:08:26,517 DEBUG botc.minecraft: chat candidate: .5) hp=20.0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: ignored outbound echo: .5) hp=20.0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: chat candidate: 5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: ignored outbound echo: 5) hp=20.0 food=20 hotbar=0 inventory=0 window
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: chat candidate: ) hp=20.0 food=20 hotbar=0 inventory=0 window=None co
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=) hp=20.0 food=20 hotbar=0 inventory=0 window=None co
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: ignored outbound echo: ) hp=20.0 food=20 hotbar=0 inventory=0 window=None co
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: chat candidate: hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,518 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: ignored outbound echo: hp=20.0 food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: chat candidate: hp=20.0 food=20 hotbar=0 invento
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=hp=20.0 food=20 hotbar=0 invento
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: ignored outbound echo: hp=20.0 food=20 hotbar=0 invento
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: chat candidate: 0.0 food=20 hotbar=0 inventory=0 window=None conta
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=0.0 food=20 hotbar=0 inventory=0 window=None conta
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: ignored outbound echo: 0.0 food=20 hotbar=0 inventory=0 window=None conta
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: chat candidate: .0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=.0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: ignored outbound echo: .0 food=20 hotbar=0 inventory=0 window=None cont
+2026-05-31 01:08:26,519 DEBUG botc.minecraft: chat candidate: 0 food=20 hotbar=0 inventory=0 window=None con
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=0 food=20 hotbar=0 inventory=0 window=None con
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: ignored outbound echo: 0 food=20 hotbar=0 inventory=0 window=None con
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: chat candidate: food=20 hotbar=0 inventory=0 window=None contai
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=food=20 hotbar=0 inventory=0 window=None contai
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: ignored outbound echo: food=20 hotbar=0 inventory=0 window=None contai
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: chat candidate: food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: ignored outbound echo: food=20 hotbar=0 inventory=0 win
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: chat candidate: hotbar=0 inventory=0 window=None
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=hotbar=0 inventory=0 window=None
+2026-05-31 01:08:26,520 DEBUG botc.minecraft: ignored outbound echo: hotbar=0 inventory=0 window=None
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: chat candidate: inventory=0 window=None containe
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: outbound echo matched stored=RBot60895: BotC pos=(9.5, -60.0, 9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0 incoming=inventory=0 window=None containe
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: ignored outbound echo: inventory=0 window=None containe
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:08:26,521 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: chat candidate: /tell Root60895
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: parse command found no command in text=/tell Root60895
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:08:26,522 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: chat candidate: Root60895
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: parse command found no command in text=Root60895
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:08:26,523 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:08:26,524 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:08:26,525 DEBUG botc.minecraft: chat candidate: ?5ac\~f
+2026-05-31 01:08:26,525 DEBUG botc.minecraft: parse command found no command in text=?5ac\~f
+2026-05-31 01:08:26,525 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,525 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,526 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,526 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,526 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,526 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,527 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,527 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,527 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,527 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,528 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,528 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,528 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,529 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,530 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,531 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,532 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,533 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,534 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,534 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,535 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,535 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,536 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,536 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,537 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,537 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,538 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,538 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,539 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,539 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,540 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,540 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,541 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,541 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,542 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,542 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,543 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,543 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,544 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,545 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,546 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,547 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,548 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,548 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,549 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,549 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,549 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,550 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,550 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,550 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,551 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,551 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,552 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,554 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,555 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,556 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,558 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,558 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,559 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,559 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,561 DEBUG botc.minecraft: extracted 61 text(s) from raw packet player_chat payload=356
+2026-05-31 01:08:26,563 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,563 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,564 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,564 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,566 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,566 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,566 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,566 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,567 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,567 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,567 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,567 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,664 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,664 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,665 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,665 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,710 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,710 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,711 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,711 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,765 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,765 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,766 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,766 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,815 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,816 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,817 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,817 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,865 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,866 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,866 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,867 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,915 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,916 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,917 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,917 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,966 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,966 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:26,967 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:26,968 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,015 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,015 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,016 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,016 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,065 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,066 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,067 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,067 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,115 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,117 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,118 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,118 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,161 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,162 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,162 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,163 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,169 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,170 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,171 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,172 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,173 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,173 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,174 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,175 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,216 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,217 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,218 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,218 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,274 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,274 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,276 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,277 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,279 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,279 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,280 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,281 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,319 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,319 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,321 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,321 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,375 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,376 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,377 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,377 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,465 INFO botc.minecraft: movement debug task=goto bot_pos=(9.5, -60.0, 9.5) target=(9.5, -60.0, 4.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:27,466 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,467 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,468 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,468 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,468 INFO botc.minecraft: movement debug task=None bot_pos=(-8.5, -62.0, 9.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16668 name='RBot60895' uuid=0ad6f186 pos=(9.5, -60.0, 9.5)] mapped_names=[RBot60895,Root60895,awndawd]
+2026-05-31 01:08:27,515 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,516 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,517 INFO botc.minecraft: movement debug A* planned start=(9, -60, 9) goal=(9, -60, 4) tolerance=0 path_len=5 chunks=9
+2026-05-31 01:08:27,517 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=waypoint anomaly waypoint=(9.5, -62.0, 8.5) delta=(0.00,-2.00,-1.00)
+2026-05-31 01:08:27,569 INFO botc.minecraft: shutdown requested

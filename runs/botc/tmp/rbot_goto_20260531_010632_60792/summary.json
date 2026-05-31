@@ -1,0 +1,11 @@
+{
+  "log": "runs/botc/tmp/rbot_goto_20260531_010632_60792/botc.log",
+  "root_status": "2026-05-31 01:06:35,716 INFO botc.minecraft: console command status result: BotC pos=(-5.5, -61.0, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0",
+  "child_status1": "2026-05-31 01:06:37,495 INFO botc.minecraft: console command ctrl_bot result: Queued status for RBot60792.",
+  "child_status2": "2026-05-31 01:06:45,619 INFO botc.minecraft: console command ctrl_bot result: Queued status for RBot60792.",
+  "target": [
+    2.5,
+    -60.0,
+    -9.5
+  ]
+}

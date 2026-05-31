@@ -1,0 +1,27 @@
+{
+	"required": true,
+	"package": "com.mcclient.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin",
+		"KnockbackMixin",
+		"ClientPlayerMixin",
+		"SpeedMixin",
+		"TimerMixin",
+		"EntityMoveMixin",
+		"ExplosionParticleMixin",
+		"FreecamCameraMixin",
+		"FreecamInputMixin",
+		"FreecamOcclusionMixin",
+		"FullbrightMixin",
+		"FireOverlayMixin",
+		"FireAnimationMixin",
+		"FovMixin",
+		"ChatMessageMixin",
+		"HashedSeedAccessor",
+		"MinecraftAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

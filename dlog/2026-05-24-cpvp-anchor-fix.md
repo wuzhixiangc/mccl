@@ -1,0 +1,220 @@
+# 2026-05-24 CPVP Anchor Fix
+
+## Work Log
+
+- Searched Minecraft Java 1.21.11 protocol references and noted protocol ID `774`, data version `4671`, and Java `21`.
+- Searched Fabric 1.21.11 API references, especially `WorldRenderEvents` and `WorldRenderContext`.
+- Searched Crystal PvP notes about obsidian, end crystals, respawn anchors, and glowstone charging.
+- Created `IMPORTANT.md` and wrote the external research notes into it.
+- Investigated the CPVP implementation across `pymcclient` and `mcclientmod`.
+- Found that `BotPythonBridge.java` could continue right-click placement even when material selection failed and only selected a fallback hotbar slot.
+- Found that the CPVP action order tried crystal placement and obsidian placement before starting a respawn-anchor sequence, so anchor placement could be starved.
+- Changed CPVP placement helpers so block/crystal/anchor charge actions only right-click after the expected item was actually selected.
+- Added a hotbar material availability check so anchor-first behavior does not block normal crystal logic when anchor or glowstone is unavailable.
+- Moved the anchor step ahead of crystal/obsidian placement in CPVP action order, while still continuing active anchor sequences first.
+- Ran focused Python tests:
+  - `python -m pytest "/Users/wuzhixiang/mccl/pymcclient/tests/test_combat_helpers.py" "/Users/wuzhixiang/mccl/pymcclient/tests/test_client_actions.py"`
+  - Result: `21 passed`.
+- Checked linter diagnostics for edited files; no linter errors were reported.
+- Updated the top of `IMPORTANT.md` to require writing all completed work into `dlog`.
+- Rechecked linter diagnostics after the `IMPORTANT.md` and `dlog` updates; no linter errors were reported.
+- Tried `./gradlew compileJava compileClientJava` with a relative path; the shell could not resolve `./gradlew`.
+- Retried Gradle with an absolute path in the sandbox; Gradle failed to start because it could not determine a usable wildcard IP.
+- Retried the same Gradle command outside the sandbox:
+  - `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileJava compileClientJava`
+  - Result: build successful.
+- Started a runtime-debug pass for CPVP not finding `lojic` on `127.0.0.1:25566`.
+- Added session `b8d07d` NDJSON instrumentation for CPVP start snapshots, player-info parsing, entity spawns, target selection, and server position confirmation.
+- Analyzed the first reproduction logs:
+  - `PlayerInfo` contained `awndawd`, `lojic`, and `bot`.
+  - `awndawd` was correctly converted into an ignored UUID.
+  - Bot position was confirmed and `awaiting_play_position` was false.
+  - Target selection rejected all cached live entities as `not_player` or `crystal`; no `lojic` player entity was present in the live entity cache.
+- Added deeper instrumentation to track player/known-UUID spawns and removals even when CPVP is not enabled.
+- Analyzed the second reproduction logs:
+  - `lojic` spawned as a player entity and was selected as the CPVP target.
+  - The CPVP start snapshot showed `aggressive: false`, proving the requested aggressive mode was not reaching the Python combat loop in that run.
+  - No anchor, glowstone, or crystal action logs were present in the session log, so action-level logs were added to the current debug log path.
+- Updated command handling so `aggressive`, `aggro`, or `激进` inside the ignore text also enables aggressive mode and is removed from the ignore list.
+- Made Python command parsing robust for boolean-like aggressive values.
+- Shortened CPVP crystal place/break cooldowns, especially in aggressive mode.
+- Added recent-crystal-base tracking and existing-crystal checks so the bot avoids repeatedly placing on an occupied or just-used crystal base.
+- Added opening-anchor priority state so the bot attempts a respawn-anchor combo before normal crystal placement.
+- Added fallback anchor placement candidates near the target when the stricter damage-scored anchor search finds no candidate.
+- Added current-session debug logs for anchor material misses, anchor candidate selection, anchor place/charge/detonate attempts, and crystal placements.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Implemented the alternate semicolon-triggered Extreme CPVP plan.
+- Added a `;` key binding in `McclientClient` that cycles Extreme CPVP modes and shows action-bar feedback.
+- Added `ExtremeMode` state to `CrystalPvpManager`: `OFF`, `BLINK_CRYSTAL`, `ANCHOR_RUSH`, and `CHAOS_CYCLE`.
+- Added a 9-block `LivingEntity` scan for Extreme CPVP targets.
+- Added a 2D radius-4 search around the target's below block for usable obsidian/bedrock crystal bases.
+- Implemented `BlinkCrystal`: blink to the target's opposite side, place an end crystal on a valid nearby base, try to break a crystal near that base, and return.
+- Implemented `AnchorRush`: blink near the target, place a respawn anchor, charge it with glowstone only after selecting glowstone, detonate with a non-glowstone item, and return.
+- Implemented `ChaosCycle`: rapidly cycles offsets around the target and alternates crystal/anchor attempts, falling back between them.
+- Added strict anchor detonator selection to avoid using glowstone as the detonation item.
+- Updated `CrystalPvpManager` status text to show when Extreme CPVP is active.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Fixed Extreme CPVP placement failures caused by standing too close to the target/base:
+  - Extreme modes now choose a stand position around the actual crystal base or respawn anchor interaction point.
+  - Stand positions require solid floor, two-block clearance, no living-entity overlap, target spacing, and interaction reach between about 2.6 and 4.45 blocks.
+- Added `DashCA` as a fourth semicolon mode.
+  - It scans living entities within 40 blocks.
+  - It chooses a valid crystal base first, otherwise a respawn anchor position.
+  - It dashes toward the action stand in steps of at most 10 blocks, performs the crystal/anchor action, then dashes back the same way.
+- Added a UI button to `CrystalPvpScreen` for cycling the semicolon Extreme CPVP modes.
+- Added UI help text documenting `BlinkCrystal`, `AnchorRush`, `ChaosCycle`, and `DashCA`.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Fixed a DashCA/Extreme movement sync bug:
+  - The previous dash only used `player.setPos(...)`, so server-side interaction range could still be checked from the old position.
+  - Added `ServerboundMovePlayerPacket.PosRot` sends for every dash step and for the return path.
+  - Reused the same movement-sync helper for BlinkCrystal, AnchorRush, and ChaosCycle blink/return movement.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Added `/cpvpdashca speed <amount>` to tune DashCA movement packet step size.
+  - Default remains `10.0` blocks per movement packet.
+  - Allowed range is `0.25` to `10.0`; lower values split movement into more packets and should be easier for servers to accept.
+  - `/cpvpdashca speed` without an amount reports the current value.
+- Updated DashCA dash segmentation to use the configured speed instead of a hardcoded 10-block step.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched normal-server movement/interaction limits for DashCA failures.
+  - Found that servers can reject movement if too many `ServerboundMovePlayerPacket` packets arrive in one tick or if movement implies an illegal distance.
+  - Found that block-use packets can be rejected as too far from the hit block when movement and interaction are not accepted in the expected order.
+- Converted DashCA from same-tick dash/use/return into a tick-based state machine:
+  - Phase 1 moves toward the action position by at most the configured speed once per tick.
+  - Phase 2 performs the crystal/anchor action on a later tick after the movement packet has been sent.
+  - Phase 3 moves back to the origin by at most the configured speed once per tick.
+- Reinterpreted `/cpvpdashca speed <amount>` as max blocks per tick instead of max blocks per packet; lower values are slower and more server-friendly.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Fixed DashCA wall/rubberband behavior on normal servers:
+  - DashCA no longer starts a long dash if the body-sized route to the action position intersects solid blocks.
+  - Each per-tick dash segment checks a body-sized collision corridor before sending movement.
+  - If a route becomes blocked or the server/client position is effectively invalid for the next step, the DashCA sequence is reset instead of continuing to force packets.
+  - If the target comes within 9 blocks while DashCA is preparing a long dash, the long dash is cancelled and nearby `ChaosCycle` logic is used instead.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Reworked DashCA movement to use local 3D A* pathing instead of direct-line dash checks:
+  - The pathfinder searches standable 3D nodes with solid floor and two-block body clearance.
+  - It supports horizontal, diagonal, one-block-up, and small downward movement.
+  - Diagonal moves require both adjacent side cells to be standable, preventing corner clipping.
+  - Each edge is checked with the body-sized collision corridor before it is accepted.
+  - DashCA now plans a path to the action position before starting and plans a return path after the action.
+  - If no valid path exists, DashCA does not attempt to dash, avoiding wall rubberbanding.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Fixed a DashCA null target crash:
+  - `tickDashCaSequence` reset the DashCA state before passing `dashCaTarget` into close-range `ChaosCycle`, which nulled the target reference and caused `findNearbyCrystalBase2D` to crash.
+  - The close target is now copied before reset and revalidated before use.
+  - `findNearbyCrystalBase2D` and `findExtremeAnchorPos` now return no candidate when called with a null target.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched causes of intermittent crystal/anchor placement failure on normal servers.
+  - End crystals require obsidian/bedrock, two clear spaces above, and no entity intersecting the crystal placement area.
+  - Normal Java block interaction reach is about 4.5 blocks, and servers can reject `UseItemOn` when the hit position is too far from the server-accepted player position.
+  - Respawn anchor charge/detonation uses normal `UseItemOn`, so it can fail from the same reach/desync problems.
+- Updated Extreme/DashCA stand selection to use eye-to-hit distance instead of feet-to-hit distance, keeping interactions within a safer reach window.
+- Sent a synchronized `PosRot` packet after rotating toward the target and before `UseItemOn`, so the server sees the accepted position/rotation before placement.
+- Changed respawn anchor charge/detonation hit results to click the face nearest the player instead of always clicking the top face.
+- Tightened end crystal candidate checks so any living entity in the crystal placement area blocks the candidate.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched whether placement failures could be caused by per-tick placement/interaction limits.
+  - Found no simple vanilla "N blocks per tick" rule, but `UseItemOn` uses sequence/action indexes and servers process interactions in order.
+  - Found Paper/Spigot-style packet spam limiting around rapid placement/interactions; repeated interactions inside the same threshold can be ignored or turn into ghost blocks.
+  - Found offhand/main-hand near-simultaneous placement can hit packet limits more easily.
+- Split DashCA action phase so it sends at most one placement/interaction action per tick:
+  - Crystal payload now places the crystal on one tick and attacks the nearby crystal on the next tick.
+  - Anchor payload now places the anchor on one tick, charges it with glowstone on the next tick, and detonates it on the following tick.
+- Extracted anchor place, charge, and detonate helpers so DashCA can rate-limit them independently.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched and confirmed that end crystal placement requires the whole placement area to be free of entities, and normal block placement checks block collision against non-spectator entities.
+- Added target-entity safety clearance for Extreme/DashCA candidates:
+  - Crystal bases now require the crystal's 2x2x2 placement volume, inflated by 0.2 blocks, to avoid the target bounding box.
+  - Respawn anchor positions now require the anchor block volume, inflated by 0.2 blocks, to avoid the target bounding box.
+  - This avoids candidates that look barely outside the hitbox client-side but are rejected server-side due to entity collision or tick-position differences.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched respawn-anchor-specific placement failures.
+  - Found no unique placement rule beyond normal block placement/use validation, entity collision, interaction reach, and server/plugin interaction handling.
+  - Respawn-anchor special logic mainly affects charging, exploding outside valid dimensions, and finding respawn stand-up positions after use.
+- Added anchor-position failover for Extreme/DashCA:
+  - Each failed respawn anchor placement increments a failure counter for that block position.
+  - After two failures, that position is temporarily skipped for about 5 seconds.
+  - Successful placement clears the failure record.
+  - Anchor candidate search now skips temporarily blocked positions, forcing later attempts to try another position.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Searched fire replacement behavior for respawn-anchor placement rollback.
+  - Fire is a replaceable/extinguishable block in normal placement contexts, but block item replacement depends on the exact server-side placement context.
+  - Automatic right-click placement into fire can therefore be accepted client-side but rolled back by the server if the replacement context or neighbor state differs.
+- Updated respawn-anchor candidate filtering to skip positions containing `Blocks.FIRE` or `Blocks.SOUL_FIRE`.
+- Also skip anchor positions whose supporting block is fire/soul fire, avoiding unstable fire-neighbor placement cases.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Entered runtime-debug mode for persistent Extreme/DashCA placement failures after fire filtering did not explain the issue.
+- Searched placement failure causes again:
+  - Fast placement can still be reverted by server prediction/ack behavior.
+  - End crystals fail when any entity occupies the placement volume.
+  - Server-side block placement/update confirmation is required before later steps are reliable.
+- Added `b8d07d` runtime logs to `CrystalPvpManager` for:
+  - Extreme tick state and target.
+  - Crystal and anchor candidate rejection summaries.
+  - DashCA sequence/path start failures.
+  - DashCA crystal placement and anchor place/charge/detonate step results.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Analyzed the placement-debug reproduction logs.
+  - Crystal candidates were all rejected by base placement rules, so DashCA fell back to anchor candidates.
+  - Anchor candidates were found, but DashCA repeatedly failed before action with `dashca no astar path`.
+  - No crystal/anchor action-step logs appeared, proving the issue in that run was unreachable action stand selection, not server rejection of an already-sent placement.
+- Changed DashCA stand selection to require reachability:
+  - Generate scored action stand candidates around the interaction point.
+  - Try A* paths to the top candidates.
+  - Start DashCA only with the first stand candidate that has a non-empty A* path.
+  - Log when all stand candidates are unreachable.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- A subsequent reproduction produced no `debug-b8d07d.log`, which means the DashCA placement instrumentation did not run.
+- Added bootstrap runtime logs:
+  - `McclientClient.onInitializeClient` writes when the loaded mod build initializes.
+  - The semicolon key handler writes when the key is consumed.
+  - `CrystalPvpManager.cycleExtremeMode` writes the selected Extreme mode.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- A later reproduction still produced no `debug-b8d07d.log`, even though bootstrap logging should run during client initialization.
+- Confirmed this is evidence that the running client did not load the newly compiled classes or did not use the current workspace build output.
+- Ran a full Gradle build instead of only `compileClientJava`:
+  - `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`
+  - Result: build successful.
+  - Generated runnable mod jar: `/Users/wuzhixiang/mccl/mcclientmod/mcclient/build/libs/mcclient-1.0.0.jar`.
+- Analyzed the post-bootstrap reproduction logs.
+  - The new build was loaded and semicolon mode switching was logged.
+  - DashCA ran and found anchor candidates.
+  - No action-step logs appeared; repeated failures were `all stand candidates were unreachable`.
+  - The player position in logs was in a cave/high-delta situation, so the A* start/goal stand resolution was too narrow.
+- Improved DashCA A* for vertical/cave paths:
+  - Start and goal stand resolution now searches 8 blocks vertically instead of 2.
+  - A* can now move vertically in the same X/Z column, supporting drops/jumps/cave movement better.
+  - A* search budget increased from 4500 to 12000 nodes.
+  - Stand resolution now slightly prefers current/below positions over upward positions when resolving airborne starts.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`; result: build successful.
+- Analyzed the next reproduction logs.
+  - New jar and semicolon mode switching were confirmed by bootstrap logs.
+  - DashCA found anchor candidates but repeatedly reported all stand candidates unreachable.
+  - Logged player and target positions were within roughly 9 blocks, so DashCA should have fallen back to nearby `ChaosCycle` instead of trying long-range A*.
+- Changed DashCA close-range fallback to use direct `Vec3` position distance rather than `Entity.distanceTo`.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful and remapped jar regenerated.
+- Analyzed the next DashCA reproduction logs:
+  - New jar loaded and DashCA ran.
+  - Anchor candidates were found, but DashCA still tried only one selected anchor/stand pair and repeatedly logged `all stand candidates were unreachable`.
+- Reworked DashCA anchor planning to be route-aware:
+  - Anchor candidate search now returns scored anchor candidates.
+  - DashCA tries multiple anchor candidates and multiple stand candidates.
+  - It starts only when it finds an anchor + stand + A* path combination.
+  - It logs the selected reachable anchor plan or the count of exhausted anchor/stand candidates.
+- Fixed a compile error from an incorrect null return while refactoring and rebuilt the remapped jar.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Analyzed the next route-aware DashCA logs.
+  - New build loaded and DashCA ran.
+  - DashCA repeatedly found anchor candidates but still logged `no reachable anchor plan`.
+  - No action-step logs appeared, proving it still failed before any placement attempt.
+- Added partial A* approach fallback:
+  - If no full anchor + stand + A* path exists, DashCA now asks A* for the best partial path toward the target.
+  - If a partial path exists, DashCA follows the first waypoint and replans on later ticks instead of standing still.
+  - Full action still only starts when a complete reachable anchor plan exists.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Isolated Extreme CPVP from normal `L` CPVP:
+  - Found that `tickExtremeMode` returned only when normal CPVP was disabled.
+  - If the normal `L` CPVP UI mode was enabled, regular auto-defense/positioning/crystal/anchor phases continued after DashCA and could interfere with A* and movement.
+  - Updated `CrystalPvpManager.tick()` so any non-off Extreme mode executes and returns immediately, making `;` modes independent of normal `L` CPVP.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Note: DashCA work after this point continued on 2026-05-25 and is recorded in `dlog/2026-05-25-dashca-work.md`.
+

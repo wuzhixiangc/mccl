@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "botc"
+version = "0.1.0"
+description = "Standalone lblt.xyz chat bot built on pymcclient."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+botc = "botc.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/botc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "../../pymcclient/src"]

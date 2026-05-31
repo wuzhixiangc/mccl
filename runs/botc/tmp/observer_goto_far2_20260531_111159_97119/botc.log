@@ -1,0 +1,1030 @@
+2026-05-31 11:11:59,870 INFO botc.minecraft: type 'op <playername>' in this terminal to allow history/system commands
+2026-05-31 11:11:59,871 DEBUG botc.minecraft: starting session host=localhost port=25566 username=Root97119 menu_slot=13 hotbar_slot=3 timeout=10.0
+2026-05-31 11:11:59,871 INFO botc.minecraft: connecting to localhost:25566 as Root97119
+2026-05-31 11:11:59,988 INFO botc.minecraft: connected
+2026-05-31 11:11:59,988 INFO botc.minecraft: using direct entry flow; skipping /login, hotbar item, and menu click
+2026-05-31 11:11:59,988 DEBUG botc.minecraft: set client poll timeout to 0.100s
+2026-05-31 11:11:59,989 INFO botc.minecraft: 用法: 游戏内输入 !chat <消息> 让 AI 公开回复；!tell <消息> 让 AI 私聊回复。
+2026-05-31 11:11:59,989 INFO botc.minecraft: 用法: 终端输入 chat <消息> 由 root bot 公开发言；tell <玩家> <消息> 由 root bot 私聊。
+2026-05-31 11:11:59,989 INFO botc.minecraft: entry flow complete; listening for !chat and !tell
+2026-05-31 11:12:00,534 INFO botc.minecraft: server switch detected
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: extracted 2 text(s) from raw packet system_chat payload=38
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: chat packet RawPacket yielded 2 text candidate(s)
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: chat candidate: === Welcome to Skyblock! ===
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: parse command found no command in text==== Welcome to Skyblock! ===
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: ignored non-command text containing bang: === Welcome to Skyblock! ===
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: chat candidate: "=== Welcome to Skyblock! ===
+2026-05-31 11:12:00,536 DEBUG botc.minecraft: parse command found no command in text="=== Welcome to Skyblock! ===
+2026-05-31 11:12:00,537 DEBUG botc.minecraft: ignored non-command text containing bang: "=== Welcome to Skyblock! ===
+2026-05-31 11:12:00,537 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 11:12:00,537 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 11:12:00,538 DEBUG botc.minecraft: chat candidate: ;Thi
+2026-05-31 11:12:00,538 DEBUG botc.minecraft: parse command found no command in text=;Thi
+2026-05-31 11:12:00,538 DEBUG botc.minecraft: chat candidate: This server uses a separate void dimension for skyblock.
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: parse command found no command in text=This server uses a separate void dimension for skyblock.
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: chat candidate: server uses a separate void dime
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: parse command found no command in text=server uses a separate void dime
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: chat candidate: uses a separate void dimension f
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: parse command found no command in text=uses a separate void dimension f
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: chat candidate: a separate void dimension for sk
+2026-05-31 11:12:00,539 DEBUG botc.minecraft: parse command found no command in text=a separate void dimension for sk
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: chat candidate: separate void dimension for skyb
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: parse command found no command in text=separate void dimension for skyb
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: chat candidate: ;This server uses a separate void dimension for skyblock.
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: parse command found no command in text=;This server uses a separate void dimension for skyblock.
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 11:12:00,540 DEBUG botc.minecraft: chat candidate: ;Use
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: parse command found no command in text=;Use
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: chat candidate: Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: parse command found no command in text=Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: ignored non-command text containing bang: Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: chat candidate: /island create <name> to s
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: parse command found no command in text=/island create <name> to s
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: chat candidate: island create <name> to start your adventure
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: parse command found no command in text=island create <name> to start your adventure
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: chat candidate: create <name> to start your a
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: parse command found no command in text=create <name> to start your a
+2026-05-31 11:12:00,541 DEBUG botc.minecraft: chat candidate: <name> to start your adventur
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: parse command found no command in text=<name> to start your adventur
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: chat candidate: ;Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: parse command found no command in text=;Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: ignored non-command text containing bang: ;Use /island create <name> to start your adventure!
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=44
+2026-05-31 11:12:00,542 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: chat candidate: (You
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: parse command found no command in text=(You
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: chat candidate: You can create up to 3 islands.
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: parse command found no command in text=You can create up to 3 islands.
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: chat candidate: can create up to 3 islands
+2026-05-31 11:12:00,543 DEBUG botc.minecraft: parse command found no command in text=can create up to 3 islands
+2026-05-31 11:12:00,544 DEBUG botc.minecraft: chat candidate: (You can create up to 3 islands.
+2026-05-31 11:12:00,545 DEBUG botc.minecraft: parse command found no command in text=(You can create up to 3 islands.
+2026-05-31 11:12:00,546 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=50
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: chat candidate: .Use
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: parse command found no command in text=.Use
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: chat candidate: Use /island help to see all commands.
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: parse command found no command in text=Use /island help to see all commands.
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: chat candidate: /island help to see all co
+2026-05-31 11:12:00,547 DEBUG botc.minecraft: parse command found no command in text=/island help to see all co
+2026-05-31 11:12:00,548 DEBUG botc.minecraft: chat candidate: .Use /island help to see all commands.
+2026-05-31 11:12:00,548 DEBUG botc.minecraft: parse command found no command in text=.Use /island help to see all commands.
+2026-05-31 11:12:00,548 DEBUG botc.minecraft: server position sync previous=None position=(8.5, -60.0, -0.5) grounded=False
+2026-05-31 11:12:00,551 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 11:12:00,551 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 11:12:00,562 INFO botc.minecraft: queued console command debug on
+2026-05-31 11:12:00,563 INFO botc.minecraft: queued console command show_logs on
+2026-05-31 11:12:00,594 DEBUG botc.minecraft: dequeued bot action !debug sender=None remaining_actions=1
+2026-05-31 11:12:00,595 DEBUG botc.minecraft: executing bot action !debug args=on
+2026-05-31 11:12:00,595 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 11:12:00,595 DEBUG botc.minecraft: execute_bot_action kind=debug parsed_args=['on']
+2026-05-31 11:12:00,595 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 11:12:00,595 INFO botc.minecraft: movement debug debug toggled enabled=True
+2026-05-31 11:12:00,596 DEBUG botc.minecraft: bot action !debug completed in 0.001s result=Move debug enabled.
+2026-05-31 11:12:00,596 INFO botc.minecraft: console task debug started: Move debug enabled.
+2026-05-31 11:12:00,596 DEBUG botc.minecraft: dequeued bot action !show_logs sender=None remaining_actions=0
+2026-05-31 11:12:00,596 DEBUG botc.minecraft: executing bot action !show_logs args=on
+2026-05-31 11:12:00,597 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 11:12:00,597 DEBUG botc.minecraft: execute_bot_action kind=show_logs parsed_args=['on']
+2026-05-31 11:12:00,597 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 11:12:00,597 INFO botc.minecraft: movement debug show_logs toggled enabled=True
+2026-05-31 11:12:00,597 DEBUG botc.minecraft: bot action !show_logs completed in 0.001s result=Task logs enabled.
+2026-05-31 11:12:00,597 INFO botc.minecraft: console task show_logs started: Task logs enabled.
+2026-05-31 11:12:00,597 INFO botc.minecraft: movement debug task=None bot_pos=(8.5, -60.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/13 [no tracked players] mapped_names=[Root97119,awndawd,bot751225]
+2026-05-31 11:12:01,610 INFO botc.minecraft: movement debug task=None bot_pos=(8.5, -60.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/27 [no tracked players] mapped_names=[Root97119,awndawd,bot751225]
+2026-05-31 11:12:02,217 DEBUG botc.minecraft: extracted 25 text(s) from raw packet system_chat payload=282
+2026-05-31 11:12:02,217 DEBUG botc.minecraft: chat packet RawPacket yielded 25 text candidate(s)
+2026-05-31 11:12:02,218 DEBUG botc.minecraft: chat candidate: with
+2026-05-31 11:12:02,218 DEBUG botc.minecraft: parse command found no command in text=with
+2026-05-31 11:12:02,218 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 11:12:02,219 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 11:12:02,220 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 11:12:02,220 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 11:12:02,220 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 11:12:02,221 DEBUG botc.minecraft: chat candidate: /tell Obs97119
+2026-05-31 11:12:02,221 DEBUG botc.minecraft: parse command found no command in text=/tell Obs97119
+2026-05-31 11:12:02,221 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 11:12:02,221 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 11:12:02,221 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 11:12:02,222 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 11:12:02,222 DEBUG botc.minecraft: chat candidate: Obs97119
+2026-05-31 11:12:02,222 DEBUG botc.minecraft: parse command found no command in text=Obs97119
+2026-05-31 11:12:02,223 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 11:12:02,223 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 11:12:02,223 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 11:12:02,224 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 11:12:02,224 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 11:12:02,224 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 11:12:02,225 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 11:12:02,225 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 11:12:02,225 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 11:12:02,225 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 11:12:02,225 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 11:12:02,226 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 11:12:02,226 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 11:12:02,226 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: chat candidate: color
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: parse command found no command in text=color
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: chat candidate: yellow
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: parse command found no command in text=yellow
+2026-05-31 11:12:02,227 DEBUG botc.minecraft: chat candidate: transl
+2026-05-31 11:12:02,228 DEBUG botc.minecraft: parse command found no command in text=transl
+2026-05-31 11:12:02,228 DEBUG botc.minecraft: chat candidate: translate
+2026-05-31 11:12:02,228 DEBUG botc.minecraft: parse command found no command in text=translate
+2026-05-31 11:12:02,228 DEBUG botc.minecraft: chat candidate: multiplayer.player.joined
+2026-05-31 11:12:02,229 DEBUG botc.minecraft: parse command found no command in text=multiplayer.player.joined
+2026-05-31 11:12:02,229 DEBUG botc.minecraft: chat candidate: ML19r69Uo
+2026-05-31 11:12:02,229 DEBUG botc.minecraft: parse command found no command in text=ML19r69Uo
+2026-05-31 11:12:02,622 INFO botc.minecraft: movement debug task=None bot_pos=(8.5, -60.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/28 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:03,677 INFO botc.minecraft: movement debug task=None bot_pos=(8.5, -60.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/28 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:03,684 DEBUG botc.minecraft: extracted 22 text(s) from raw packet player_chat payload=271
+2026-05-31 11:12:03,684 DEBUG botc.minecraft: chat packet RawPacket yielded 22 text candidate(s)
+2026-05-31 11:12:03,685 DEBUG botc.minecraft: chat candidate: !goto 85 -60 -252
+2026-05-31 11:12:03,686 DEBUG botc.minecraft: extract sender: empty prefix strict=False
+2026-05-31 11:12:03,686 DEBUG botc.minecraft: parse command accepted kind=goto sender=None message=85 -60 -252
+2026-05-31 11:12:03,687 DEBUG botc.minecraft: chat candidate: f]
+2026-05-31 11:12:03,687 DEBUG botc.minecraft: parse command found no command in text=f]
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 11:12:03,688 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: chat candidate: /tell Obs97119
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: parse command found no command in text=/tell Obs97119
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 11:12:03,689 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: chat candidate: Obs97119
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: parse command found no command in text=Obs97119
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 11:12:03,690 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 11:12:03,691 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: chat candidate: ML19r69Uo
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: parse command found no command in text=ML19r69Uo
+2026-05-31 11:12:03,692 INFO botc.minecraft: received !goto from unknown: 85 -60 -252
+2026-05-31 11:12:03,692 DEBUG botc.minecraft: queued bot action !goto sender=None actions_size=1
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: dequeued bot action !goto sender=None remaining_actions=0
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: executing bot action !goto args=85 -60 -252
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: parsed args message=85 -60 -252 args=['85', '-60', '-252']
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: execute_bot_action kind=goto parsed_args=['85', '-60', '-252']
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: parsed args message=85 -60 -252 args=['85', '-60', '-252']
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: bot action !goto completed in 0.001s result=Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,693 DEBUG botc.minecraft: remembered outbound echo guard entries=1 text=Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,694 DEBUG botc.minecraft: sending reply kind=goto target=None len=37 text=Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,694 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 11:12:03,694 INFO botc.minecraft: movement debug task=goto bot_pos=(8.5, -60.0, -0.5) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/28 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:03,694 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,695 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,695 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,695 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,696 INFO botc.minecraft: task goto direct moving distance=262.88 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,696 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,696 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,696 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,696 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,697 INFO botc.minecraft: task goto direct moving distance=262.87 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,697 DEBUG botc.minecraft: extracted 24 text(s) from raw packet player_chat payload=295
+2026-05-31 11:12:03,697 DEBUG botc.minecraft: chat packet RawPacket yielded 24 text candidate(s)
+2026-05-31 11:12:03,697 DEBUG botc.minecraft: chat candidate: %Goto target set to 85.0
+2026-05-31 11:12:03,697 DEBUG botc.minecraft: parse command found no command in text=%Goto target set to 85.0
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: chat candidate: Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: ignored outbound echo: Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: chat candidate: target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: ignored outbound echo: target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: chat candidate: fi
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: parse command found no command in text=fi
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 11:12:03,698 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 11:12:03,699 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: chat candidate: /tell bot751225
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: parse command found no command in text=/tell bot751225
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: chat candidate: bot751225
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: parse command found no command in text=bot751225
+2026-05-31 11:12:03,700 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 11:12:03,701 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: chat candidate: %Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=%Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,702 DEBUG botc.minecraft: ignored outbound echo: %Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,703 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,703 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,704 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,704 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,704 INFO botc.minecraft: task goto direct moving distance=262.86 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,705 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,705 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,705 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,705 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,706 INFO botc.minecraft: task goto direct moving distance=262.83 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,707 DEBUG botc.minecraft: extracted 25 text(s) from raw packet player_chat payload=295
+2026-05-31 11:12:03,707 DEBUG botc.minecraft: chat packet RawPacket yielded 25 text candidate(s)
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: chat candidate: %Goto target set to
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: parse command found no command in text=%Goto target set to
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: chat candidate: Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: ignored outbound echo: Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: chat candidate: target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,708 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,709 DEBUG botc.minecraft: ignored outbound echo: target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,709 DEBUG botc.minecraft: chat candidate: fn
+2026-05-31 11:12:03,709 DEBUG botc.minecraft: parse command found no command in text=fn
+2026-05-31 11:12:03,709 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 11:12:03,710 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 11:12:03,710 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 11:12:03,710 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 11:12:03,710 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 11:12:03,710 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: /tell Root97119
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: parse command found no command in text=/tell Root97119
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 11:12:03,711 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 11:12:03,712 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 11:12:03,712 DEBUG botc.minecraft: chat candidate: Root97119
+2026-05-31 11:12:03,712 DEBUG botc.minecraft: parse command found no command in text=Root97119
+2026-05-31 11:12:03,712 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 11:12:03,712 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 11:12:03,713 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 11:12:03,713 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 11:12:03,713 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 11:12:03,713 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 11:12:03,714 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 11:12:03,715 DEBUG botc.minecraft: chat candidate: t^-|<@W2
+2026-05-31 11:12:03,715 DEBUG botc.minecraft: parse command found no command in text=t^-|<@W2
+2026-05-31 11:12:03,715 DEBUG botc.minecraft: chat candidate: %Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,715 DEBUG botc.minecraft: outbound echo matched stored=Goto target set to 85.0 -60.0 -252.0. incoming=%Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,715 DEBUG botc.minecraft: ignored outbound echo: %Goto target set to 85.0 -60.0 -252.0.
+2026-05-31 11:12:03,715 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,716 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,716 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,716 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,716 INFO botc.minecraft: task goto direct moving distance=262.83 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,717 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,717 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,717 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,718 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,718 INFO botc.minecraft: task goto direct moving distance=262.79 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,718 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,719 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,719 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,719 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,720 INFO botc.minecraft: task goto direct moving distance=262.78 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,721 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,721 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,722 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,722 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,723 INFO botc.minecraft: task goto direct moving distance=262.77 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,723 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,723 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,724 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,724 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,724 INFO botc.minecraft: task goto direct moving distance=262.76 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,725 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,727 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,727 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,727 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,728 INFO botc.minecraft: task goto direct moving distance=262.75 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,729 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,730 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,730 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,730 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,731 INFO botc.minecraft: task goto direct moving distance=262.74 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,732 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,732 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,732 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,732 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,733 INFO botc.minecraft: task goto direct moving distance=262.73 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,733 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,734 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,734 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,734 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,734 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,734 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,734 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,735 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,735 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,735 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,736 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,736 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,737 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,737 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,737 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,738 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,738 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,738 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,738 INFO botc.minecraft: task goto direct moving distance=262.72 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,738 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,738 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,738 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,739 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,739 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,739 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,740 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,740 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,740 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,741 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,741 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,742 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,742 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,742 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,743 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,743 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,743 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,744 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,744 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,745 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,745 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,745 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,745 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,745 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,746 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,746 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,746 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,747 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,747 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,747 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,748 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,748 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,748 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,749 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,749 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,750 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,750 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,750 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,750 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,750 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,750 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,751 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,751 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,752 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,752 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,752 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,752 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,752 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,752 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,753 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,753 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,753 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,754 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,755 INFO botc.minecraft: task goto direct moving distance=262.71 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,755 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,756 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,756 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,756 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,756 INFO botc.minecraft: task goto direct moving distance=262.70 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,757 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,757 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,757 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,758 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,758 INFO botc.minecraft: task goto direct moving distance=262.69 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,758 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,758 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,759 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,759 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,759 INFO botc.minecraft: task goto direct moving distance=262.69 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,760 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,760 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,761 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,761 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,761 INFO botc.minecraft: task goto direct moving distance=262.68 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,762 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,762 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,763 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,763 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,764 INFO botc.minecraft: task goto direct moving distance=262.67 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,764 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,765 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,765 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,765 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,766 INFO botc.minecraft: task goto direct moving distance=262.67 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,766 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,767 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,767 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,768 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,768 INFO botc.minecraft: task goto direct moving distance=262.66 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,768 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,769 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,769 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,769 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,770 INFO botc.minecraft: task goto direct moving distance=262.65 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,770 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,770 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,771 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,771 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,772 INFO botc.minecraft: task goto direct moving distance=262.64 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,772 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,772 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,772 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,772 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,772 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,773 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,773 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,774 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,774 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,774 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,775 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,775 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,775 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,776 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,776 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,777 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,777 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,778 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,778 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,778 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,779 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,779 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,779 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,779 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,779 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,780 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,780 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,781 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,881 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,881 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,881 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,881 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,881 INFO botc.minecraft: task goto direct moving distance=262.63 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,882 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,882 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,882 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,882 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,882 INFO botc.minecraft: task goto direct moving distance=262.43 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:03,984 INFO botc.minecraft: movement debug A* planned start=(8, -60, -1) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,984 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -1) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,984 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,985 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:03,985 INFO botc.minecraft: task goto direct moving distance=262.43 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:03,985 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:03,986 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:03,986 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:03,986 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:03,986 INFO botc.minecraft: task goto direct moving distance=262.23 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,088 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,088 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,088 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,088 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,089 INFO botc.minecraft: task goto direct moving distance=262.23 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,089 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,089 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,090 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,090 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,090 INFO botc.minecraft: task goto direct moving distance=262.03 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,192 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,192 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,192 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,193 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,193 INFO botc.minecraft: task goto direct moving distance=262.02 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,193 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,194 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,194 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,194 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,194 INFO botc.minecraft: task goto direct moving distance=261.82 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,295 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,295 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,295 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,296 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,296 INFO botc.minecraft: task goto direct moving distance=261.82 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,296 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,297 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,297 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,297 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,298 INFO botc.minecraft: task goto direct moving distance=261.62 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,399 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,399 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,399 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,400 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,400 INFO botc.minecraft: task goto direct moving distance=261.61 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,400 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,400 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,400 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,400 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,400 INFO botc.minecraft: task goto direct moving distance=261.41 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,502 INFO botc.minecraft: movement debug A* planned start=(8, -60, -2) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,502 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -2) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,502 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,502 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,503 INFO botc.minecraft: task goto direct moving distance=261.41 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,503 INFO botc.minecraft: movement debug A* planned start=(8, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,503 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,503 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,503 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,504 INFO botc.minecraft: task goto direct moving distance=261.21 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,564 INFO botc.minecraft: movement debug A* planned start=(8, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,564 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(8, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,564 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,565 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,565 INFO botc.minecraft: task goto direct moving distance=261.21 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,565 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,565 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,565 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,566 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,566 INFO botc.minecraft: task goto direct moving distance=261.01 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,667 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,667 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,668 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,668 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,668 INFO botc.minecraft: task goto direct moving distance=261.01 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,668 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,668 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,668 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,668 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,668 INFO botc.minecraft: task goto direct moving distance=260.81 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,715 INFO botc.minecraft: movement debug task=goto bot_pos=(9.10202102998105, -60.0, -2.479193320787346) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:04,716 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,716 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,716 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,716 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,716 INFO botc.minecraft: task goto direct moving distance=260.81 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,716 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,717 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,717 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,717 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,717 INFO botc.minecraft: task goto direct moving distance=260.62 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,818 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,818 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,819 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,819 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,819 INFO botc.minecraft: task goto direct moving distance=260.62 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,819 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,819 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,819 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,819 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:04,819 INFO botc.minecraft: task goto direct moving distance=260.42 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:04,921 INFO botc.minecraft: movement debug A* planned start=(9, -60, -3) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,923 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -3) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,923 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,924 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,924 INFO botc.minecraft: task goto direct moving distance=260.42 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:04,925 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:04,925 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:04,926 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:04,926 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:04,926 INFO botc.minecraft: task goto direct moving distance=260.22 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,028 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,029 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,030 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,031 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,031 INFO botc.minecraft: task goto direct moving distance=260.21 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,032 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,032 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,032 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,033 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,033 INFO botc.minecraft: task goto direct moving distance=260.01 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,134 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,135 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,135 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,135 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,135 INFO botc.minecraft: task goto direct moving distance=260.00 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,136 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,136 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,136 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,137 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,137 INFO botc.minecraft: task goto direct moving distance=259.80 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,239 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,239 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,240 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,240 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,240 INFO botc.minecraft: task goto direct moving distance=259.79 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,241 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,241 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,241 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,241 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,242 INFO botc.minecraft: task goto direct moving distance=259.59 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,317 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,317 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,318 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,318 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,318 INFO botc.minecraft: task goto direct moving distance=259.59 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,318 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,318 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,318 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,318 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:05,319 INFO botc.minecraft: task goto direct moving distance=259.39 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:05,421 INFO botc.minecraft: movement debug A* planned start=(9, -60, -4) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,421 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -4) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,422 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,422 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,422 INFO botc.minecraft: task goto direct moving distance=259.39 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,423 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,423 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,423 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,424 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,424 INFO botc.minecraft: task goto direct moving distance=259.19 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,525 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,525 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,525 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,525 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,526 INFO botc.minecraft: task goto direct moving distance=259.18 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,526 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,526 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,527 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,527 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:05,527 INFO botc.minecraft: task goto direct moving distance=258.98 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:05,569 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,570 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,570 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,570 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,571 INFO botc.minecraft: task goto direct moving distance=258.98 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,571 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,571 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,572 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,572 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,572 INFO botc.minecraft: task goto direct moving distance=258.81 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,674 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,674 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,674 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,675 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,675 INFO botc.minecraft: task goto direct moving distance=258.80 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,675 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,675 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,676 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,676 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:05,676 INFO botc.minecraft: task goto direct moving distance=258.60 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:05,777 INFO botc.minecraft: movement debug task=goto bot_pos=(9.744411339104296, -60.0, -4.59110394489839) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:05,778 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,779 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,779 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,779 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,780 INFO botc.minecraft: task goto direct moving distance=258.60 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,781 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,781 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,781 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,782 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,782 INFO botc.minecraft: task goto direct moving distance=258.40 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,883 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,883 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,883 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,883 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,884 INFO botc.minecraft: task goto direct moving distance=258.39 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,884 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,884 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,884 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,884 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:05,884 INFO botc.minecraft: task goto direct moving distance=258.19 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:05,985 INFO botc.minecraft: movement debug A* planned start=(9, -60, -5) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,986 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -5) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,986 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,986 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,986 INFO botc.minecraft: task goto direct moving distance=258.19 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:05,986 INFO botc.minecraft: movement debug A* planned start=(9, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:05,986 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:05,987 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:05,987 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:05,987 INFO botc.minecraft: task goto direct moving distance=257.99 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,089 INFO botc.minecraft: movement debug A* planned start=(9, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,089 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,090 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,090 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,090 INFO botc.minecraft: task goto direct moving distance=257.99 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,090 INFO botc.minecraft: movement debug A* planned start=(9, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,090 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,090 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,091 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:06,091 INFO botc.minecraft: task goto direct moving distance=257.79 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:06,192 INFO botc.minecraft: movement debug A* planned start=(9, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,193 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(9, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,193 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,193 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,193 INFO botc.minecraft: task goto direct moving distance=257.79 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,194 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,194 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,194 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,194 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,195 INFO botc.minecraft: task goto direct moving distance=257.59 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,296 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,297 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,297 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,297 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,297 INFO botc.minecraft: task goto direct moving distance=257.58 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,298 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,298 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,298 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,299 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,299 INFO botc.minecraft: task goto direct moving distance=257.38 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,400 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,401 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,401 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,401 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,401 INFO botc.minecraft: task goto direct moving distance=257.37 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,402 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,402 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,402 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,403 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,403 INFO botc.minecraft: task goto direct moving distance=257.17 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,506 INFO botc.minecraft: movement debug A* planned start=(10, -60, -6) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,507 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -6) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,507 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,508 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,508 INFO botc.minecraft: task goto direct moving distance=257.17 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,508 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,509 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,510 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,510 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,510 INFO botc.minecraft: task goto direct moving distance=256.97 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,564 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,564 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,564 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,565 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,565 INFO botc.minecraft: task goto direct moving distance=256.96 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,565 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,565 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,565 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,565 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:06,565 INFO botc.minecraft: task goto direct moving distance=256.76 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:06,667 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,667 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,667 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,668 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,668 INFO botc.minecraft: task goto direct moving distance=256.76 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,668 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,669 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,669 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,669 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,669 INFO botc.minecraft: task goto direct moving distance=256.56 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,770 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,771 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,772 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,772 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,772 INFO botc.minecraft: task goto direct moving distance=256.55 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,773 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:06,773 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:06,773 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:06,774 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:06,774 INFO botc.minecraft: task goto direct moving distance=256.35 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:06,875 INFO botc.minecraft: movement debug task=goto bot_pos=(10.400183948579599, -60.0, -6.747009974742008) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:11,761 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,761 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,763 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,764 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,765 INFO botc.minecraft: task goto direct moving distance=256.35 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,766 INFO botc.minecraft: movement debug task=goto bot_pos=(10.458385996517677, -60.0, -6.938353962407714) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=26918 name='Obs97119' uuid=1d4de74c pos=(-9.5, -60.0, -9.5)] mapped_names=[Obs97119,Root97119,awndawd,bot751225]
+2026-05-31 11:12:11,766 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,766 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,766 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,766 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,766 INFO botc.minecraft: task goto direct moving distance=256.15 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,768 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,768 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,769 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,769 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,770 INFO botc.minecraft: task goto direct moving distance=256.14 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,770 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,771 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,771 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,771 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,771 INFO botc.minecraft: task goto direct moving distance=256.13 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,772 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,772 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,773 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,773 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,773 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,774 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,774 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,774 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,774 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,774 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,775 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,775 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,775 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,775 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,775 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,775 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,776 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,776 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,776 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,777 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,777 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,777 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,777 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,777 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,778 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,778 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,779 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,779 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,779 INFO botc.minecraft: task goto direct moving distance=256.12 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,779 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,779 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,779 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,780 INFO botc.minecraft: task goto direct moving distance=256.11 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,780 INFO botc.minecraft: task goto direct moving distance=256.11 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,780 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,781 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,781 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,781 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,781 INFO botc.minecraft: task goto direct moving distance=256.11 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,781 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,782 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,782 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,782 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,782 INFO botc.minecraft: task goto direct moving distance=256.11 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:11,794 INFO botc.minecraft: queued console command status 
+2026-05-31 11:12:11,883 DEBUG botc.minecraft: dequeued bot action !status sender=None remaining_actions=0
+2026-05-31 11:12:11,883 DEBUG botc.minecraft: executing bot action !status args=
+2026-05-31 11:12:11,883 DEBUG botc.minecraft: parsed args message= args=[]
+2026-05-31 11:12:11,884 DEBUG botc.minecraft: execute_bot_action kind=status parsed_args=[]
+2026-05-31 11:12:11,884 DEBUG botc.minecraft: bot action !status completed in 0.000s result=BotC predicted_pos=(10.469000741694105, -60.0, -6.973250804392961) server_pos=(8.5, -60.0, -0.5) last_move=211793.937 last_sync=211782.706 hp=20.0 food=20 hotbar=0 inventory=0 w...
+2026-05-31 11:12:11,884 INFO botc.minecraft: console command status result: BotC predicted_pos=(10.469000741694105, -60.0, -6.973250804392961) server_pos=(8.5, -60.0, -0.5) last_move=211793.937 last_sync=211782.706 hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 11:12:11,884 INFO botc.minecraft: movement debug A* planned start=(10, -60, -7) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,884 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -7) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,885 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,885 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,885 INFO botc.minecraft: task goto direct moving distance=256.11 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,886 INFO botc.minecraft: movement debug A* planned start=(10, -60, -8) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,887 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -8) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,887 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,887 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,887 INFO botc.minecraft: task goto direct moving distance=255.91 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,988 INFO botc.minecraft: movement debug A* planned start=(10, -60, -8) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,989 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -8) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,989 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,989 DEBUG botc.minecraft: computed look target 85.000 -60.000 -252.000 -> yaw=-163.082 pitch=-0.000
+2026-05-31 11:12:11,989 INFO botc.minecraft: task goto direct moving distance=255.90 target=(85.0, -60.0, -252.0) sent=True
+2026-05-31 11:12:11,989 INFO botc.minecraft: movement debug A* planned start=(10, -60, -8) goal=(85, -60, -252) tolerance=0 path_len=0 chunks=9
+2026-05-31 11:12:11,989 INFO botc.minecraft: movement debug A* empty path for far/unloaded target; skipping local recovery start=(10, -60, -8) goal=(85, -60, -252) far=True
+2026-05-31 11:12:11,989 INFO botc.minecraft: movement debug A* no path because target is outside loaded chunks; direct fallback target=(85.0, -60.0, -252.0) chunks=9
+2026-05-31 11:12:11,990 INFO botc.minecraft: movement debug direct step budget empty target=(85.0, -60.0, -252.0)
+2026-05-31 11:12:11,990 INFO botc.minecraft: task goto direct moving distance=255.70 target=(85.0, -60.0, -252.0) sent=False
+2026-05-31 11:12:12,008 INFO botc.minecraft: shutdown requested

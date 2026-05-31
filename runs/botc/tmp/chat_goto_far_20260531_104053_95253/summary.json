@@ -1,0 +1,11 @@
+{
+  "log": "runs/botc/tmp/chat_goto_far_20260531_104053_95253/botc.log",
+  "interesting_tail": [
+    "2026-05-31 10:41:06,022 INFO botc.minecraft: received !goto from unknown: 85 -60 -252",
+    "2026-05-31 10:41:06,031 INFO botc.minecraft: movement debug task=goto bot_pos=(-9.5, -60.0, -7.5) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=2/8 [id=17632 name='awndawd' uuid=b56d23b8 pos=(-5.6, -63.0, 5.4); id=23320 name='Cmd95253' uuid=1fdd015e pos=(4.5, -63.0, 2.5)] mapped_names=[Cmd95253,Root95253,awndawd]",
+    "2026-05-31 10:41:07,032 INFO botc.minecraft: movement debug task=goto bot_pos=(-8.052752952969648, -60.0, -9.795567435687987) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=2/7 [id=17632 name='awndawd' uuid=b56d23b8 pos=(-6.0, -62.2, 2.3); id=23320 name='Cmd95253' uuid=1fdd015e pos=(4.5, -63.0, 2.5)] mapped_names=[Cmd95253,Root95253,awndawd]",
+    "2026-05-31 10:41:11,120 INFO botc.minecraft: movement debug task=goto bot_pos=(-8.001020407846365, -60.0, -9.861495784372146) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=2/7 [id=17632 name='awndawd' uuid=b56d23b8 pos=(-6.0, -61.8, 2.2); id=23320 name='Cmd95253' uuid=1fdd015e pos=(4.5, -63.0, 2.5)] mapped_names=[Cmd95253,Root95253,awndawd]",
+    "2026-05-31 10:41:11,162 DEBUG botc.minecraft: bot action !status completed in 0.001s result=BotC pos=(-7.856336371187384, -60.0, -10.041655116248425) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0",
+    "2026-05-31 10:41:11,162 INFO botc.minecraft: console command status result: BotC pos=(-7.856336371187384, -60.0, -10.041655116248425) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0"
+  ]
+}

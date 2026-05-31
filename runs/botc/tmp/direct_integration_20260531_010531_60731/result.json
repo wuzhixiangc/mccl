@@ -1,0 +1,752 @@
+{
+  "botc_command": [
+    "/opt/anaconda3/bin/python",
+    "-u",
+    "-m",
+    "botc",
+    "--entry-flow",
+    "direct",
+    "--host",
+    "localhost",
+    "--port",
+    "25566",
+    "--username",
+    "BotCD60731",
+    "--once",
+    "--log-level",
+    "DEBUG",
+    "--timeout",
+    "10",
+    "--poll-timeout",
+    "0.10"
+  ],
+  "botc_exit_code": 0,
+  "commands": [
+    {
+      "command": "debug on",
+      "duration_s": 0.05550098419189453,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,144 INFO botc.minecraft: console command debug result: Move debug enabled.",
+      "sent_at": 1780160733.125729,
+      "status": "pass"
+    },
+    {
+      "command": "show_logs on",
+      "duration_s": 0.054666996002197266,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,213 INFO botc.minecraft: console command show_logs result: Task logs enabled.",
+      "sent_at": 1780160733.1812868,
+      "status": "pass"
+    },
+    {
+      "command": "status",
+      "duration_s": 0.10811305046081543,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,316 INFO botc.minecraft: console command status result: BotC pos=(0.5, -60.0, -9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0",
+      "sent_at": 1780160733.235967,
+      "status": "pass"
+    },
+    {
+      "command": "list",
+      "duration_s": 0.05643510818481445,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,374 INFO botc.minecraft: console command list result: Online players (3): awndawd, BotCD60731, BotCT60731",
+      "sent_at": 1780160733.344138,
+      "status": "pass"
+    },
+    {
+      "command": "inventory_items",
+      "duration_s": 0.10702085494995117,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,478 INFO botc.minecraft: console command inventory_items result: Inventory items: (none known)",
+      "sent_at": 1780160733.400604,
+      "status": "pass"
+    },
+    {
+      "command": "slot 0",
+      "duration_s": 0.10552191734313965,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,583 INFO botc.minecraft: console command slot result: Selected hotbar slot 0.",
+      "sent_at": 1780160733.5076532,
+      "status": "pass"
+    },
+    {
+      "command": "use",
+      "duration_s": 0.10775589942932129,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,686 INFO botc.minecraft: console command use result: Used selected item.",
+      "sent_at": 1780160733.613193,
+      "status": "pass"
+    },
+    {
+      "command": "command give BotCD60731 minecraft:diamond_helmet 1",
+      "duration_s": 0.10947203636169434,
+      "error": "",
+      "observed": "2026-05-31 01:05:33,790 INFO botc.minecraft: console command command result: Server command sent.",
+      "sent_at": 1780160733.720963,
+      "status": "pass"
+    },
+    {
+      "command": "inventory_items",
+      "duration_s": 0.10641002655029297,
+      "error": "",
+      "observed": "2026-05-31 01:05:34,917 INFO botc.minecraft: console command inventory_items result: Inventory items: (none known)",
+      "sent_at": 1780160734.8335109,
+      "status": "pass"
+    },
+    {
+      "command": "wear_armor minecraft:diamond_helmet helmet",
+      "duration_s": 0.05626082420349121,
+      "error": "",
+      "observed": "2026-05-31 01:05:34,968 INFO botc.minecraft: console command wear_armor result: !wear_armor failed: item 'minecraft:diamond_helmet' is not present in known inventory/hotbar slots",
+      "sent_at": 1780160734.939938,
+      "status": "fail"
+    },
+    {
+      "command": "goto 1.500 -60.000 -9.500 0.55",
+      "duration_s": 0.054991960525512695,
+      "error": "",
+      "observed": "2026-05-31 01:05:35,014 INFO botc.minecraft: console command goto result: Goto target set to 1.5 -60.0 -9.5.",
+      "sent_at": 1780160734.996217,
+      "status": "pass"
+    },
+    {
+      "command": "status",
+      "duration_s": 0.056588172912597656,
+      "error": "",
+      "observed": "2026-05-31 01:05:39,067 INFO botc.minecraft: console command status result: BotC pos=(0.9623778494785075, -60.0, -9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0",
+      "sent_at": 1780160739.053432,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.05666494369506836,
+      "error": "",
+      "observed": "2026-05-31 01:05:39,116 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160739.110065,
+      "status": "pass"
+    },
+    {
+      "command": "command setblock 2 -60 -10 minecraft:stone",
+      "duration_s": 0.05576300621032715,
+      "error": "",
+      "observed": "2026-05-31 01:05:39,175 INFO botc.minecraft: console command command result: Server command sent.",
+      "sent_at": 1780160739.166817,
+      "status": "pass"
+    },
+    {
+      "command": "command setblock 2 -59 -10 minecraft:air",
+      "duration_s": 0.05583620071411133,
+      "error": "",
+      "observed": "2026-05-31 01:05:39,267 INFO botc.minecraft: console command command result: Server command sent.",
+      "sent_at": 1780160739.22259,
+      "status": "pass"
+    },
+    {
+      "command": "command setblock 2 -58 -10 minecraft:air",
+      "duration_s": 0.052278995513916016,
+      "error": "",
+      "observed": "2026-05-31 01:05:39,317 INFO botc.minecraft: console command command result: Server command sent.",
+      "sent_at": 1780160739.2784572,
+      "status": "pass"
+    },
+    {
+      "command": "goto 2.500 -59.000 -9.500 0.45",
+      "duration_s": 0.05571722984313965,
+      "error": "",
+      "observed": "2026-05-31 01:05:40,363 INFO botc.minecraft: console command goto result: Goto target set to 2.5 -59.0 -9.5.",
+      "sent_at": 1780160740.3309429,
+      "status": "pass"
+    },
+    {
+      "command": "status",
+      "duration_s": 0.055676937103271484,
+      "error": "",
+      "observed": "2026-05-31 01:05:50,423 INFO botc.minecraft: console command status result: BotC pos=(1.9162391079176457, -60.0, -9.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0",
+      "sent_at": 1780160750.390124,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.05358076095581055,
+      "error": "",
+      "observed": "2026-05-31 01:05:50,466 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160750.445903,
+      "status": "pass"
+    },
+    {
+      "command": "follow BotCT60731 2.0",
+      "duration_s": 0.05120491981506348,
+      "error": "",
+      "observed": "2026-05-31 01:05:50,523 INFO botc.minecraft: console command follow result: Following player BotCT60731.",
+      "sent_at": 1780160750.4995131,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.055304765701293945,
+      "error": "",
+      "observed": "2026-05-31 01:05:54,567 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160754.555839,
+      "status": "pass"
+    },
+    {
+      "command": "follow_entity 15628 2.0",
+      "duration_s": 0.05562710762023926,
+      "error": "",
+      "observed": "2026-05-31 01:05:54,624 INFO botc.minecraft: console command follow_entity result: Following entity 15628.",
+      "sent_at": 1780160754.61116,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.05533623695373535,
+      "error": "",
+      "observed": "2026-05-31 01:05:57,718 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160757.6717708,
+      "status": "pass"
+    },
+    {
+      "command": "pve BotCT60731",
+      "duration_s": 0.10910201072692871,
+      "error": "",
+      "observed": "2026-05-31 01:05:57,822 INFO botc.minecraft: console command pve result: PVE task enabled.",
+      "sent_at": 1780160757.727113,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.05301094055175781,
+      "error": "",
+      "observed": "2026-05-31 01:05:59,867 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160759.837419,
+      "status": "pass"
+    },
+    {
+      "command": "cpvp BotCT60731",
+      "duration_s": 0.055136919021606445,
+      "error": "",
+      "observed": "2026-05-31 01:05:59,924 INFO botc.minecraft: console command cpvp result: CPvP task enabled.",
+      "sent_at": 1780160759.890474,
+      "status": "pass"
+    },
+    {
+      "command": "stop",
+      "duration_s": 0.053495168685913086,
+      "error": "",
+      "observed": "2026-05-31 01:06:01,974 INFO botc.minecraft: console command stop result: Stopped active BotC task.",
+      "sent_at": 1780160761.9473438,
+      "status": "pass"
+    },
+    {
+      "command": "create_bot BotCS60731 Owner",
+      "duration_s": 0.05545186996459961,
+      "error": "",
+      "observed": "2026-05-31 01:06:02,026 INFO botc.minecraft: console command create_bot result: Created bot BotCS60731 for owner Owner.",
+      "sent_at": 1780160762.000857,
+      "status": "pass"
+    },
+    {
+      "command": "squad create sq60731 BotCS60731",
+      "duration_s": 0.05105090141296387,
+      "error": "",
+      "observed": "2026-05-31 01:06:02,231 INFO botc.minecraft: console command squad result: Created squad sq60731: botcs60731.",
+      "sent_at": 1780160762.1871822,
+      "status": "pass"
+    },
+    {
+      "command": "squad status sq60731",
+      "duration_s": 0.11085724830627441,
+      "error": "",
+      "observed": "2026-05-31 01:06:02,337 INFO botc.minecraft: console command squad result: Squad sq60731 mode=idle leader=botcs60731 guard=- target=- members=BotCS60731:leader:ready:target=-",
+      "sent_at": 1780160762.238246,
+      "status": "pass"
+    },
+    {
+      "command": "squad pve sq60731 guard:BotCD60731 radius:8",
+      "duration_s": 0.10936880111694336,
+      "error": "",
+      "observed": "2026-05-31 01:06:02,441 INFO botc.minecraft: console command squad result: Squad sq60731 PVE enabled with 1 member(s).",
+      "sent_at": 1780160762.349198,
+      "status": "pass"
+    },
+    {
+      "command": "squad stop sq60731",
+      "duration_s": 0.10973191261291504,
+      "error": "",
+      "observed": "2026-05-31 01:06:04,524 INFO botc.minecraft: console command squad result: Stopped squad sq60731.",
+      "sent_at": 1780160764.462558,
+      "status": "pass"
+    },
+    {
+      "command": "squad disband sq60731",
+      "duration_s": 0.05376911163330078,
+      "error": "",
+      "observed": "2026-05-31 01:06:04,618 INFO botc.minecraft: console command squad result: Disbanded squad sq60731.",
+      "sent_at": 1780160764.572305,
+      "status": "pass"
+    },
+    {
+      "command": "spuad status typo",
+      "duration_s": 0.000598907470703125,
+      "error": "",
+      "observed": "2026-05-31 01:06:04,628 WARNING botc.minecraft: unknown console command 'spuad status typo'; use op/deop/ops, shutdown/logout, logout_child_bot <name>, chat <msg>, tell <target> <msg>, or a mcclient command such as respawn/slot/attack",
+      "sent_at": 1780160764.6260831,
+      "status": "pass"
+    },
+    {
+      "command": "shutdown",
+      "duration_s": 0.0010859966278076172,
+      "error": "",
+      "observed": "",
+      "sent_at": 1780160764.682678,
+      "status": "pass"
+    }
+  ],
+  "ended_at": 1780160764.7610471,
+  "events": [
+    "2026-05-31T01:05:31 TARGET_CONNECTED pos=None",
+    "2026-05-31T01:05:31 BOTC_START /opt/anaconda3/bin/python -u -m botc --entry-flow direct --host localhost --port 25566 --username BotCD60731 --once --log-level DEBUG --timeout 10 --poll-timeout 0.10",
+    "2026-05-31T01:05:32 BOTC_ENTRY_OK",
+    "2026-05-31T01:05:33 INITIAL_POSITION (0.5, -60.0, -9.5)",
+    "2026-05-31T01:05:33 SEND debug on",
+    "2026-05-31T01:05:33 SEND show_logs on",
+    "2026-05-31T01:05:33 SEND status",
+    "2026-05-31T01:05:33 SEND list",
+    "2026-05-31T01:05:33 SEND inventory_items",
+    "2026-05-31T01:05:33 SEND slot 0",
+    "2026-05-31T01:05:33 SEND use",
+    "2026-05-31T01:05:33 SEND command give BotCD60731 minecraft:diamond_helmet 1",
+    "2026-05-31T01:05:34 SEND inventory_items",
+    "2026-05-31T01:05:34 SEND wear_armor minecraft:diamond_helmet helmet",
+    "2026-05-31T01:05:34 SEND goto 1.500 -60.000 -9.500 0.55",
+    "2026-05-31T01:05:39 SEND status",
+    "2026-05-31T01:05:39 SEND stop",
+    "2026-05-31T01:05:39 SEND command setblock 2 -60 -10 minecraft:stone",
+    "2026-05-31T01:05:39 SEND command setblock 2 -59 -10 minecraft:air",
+    "2026-05-31T01:05:39 SEND command setblock 2 -58 -10 minecraft:air",
+    "2026-05-31T01:05:40 SEND goto 2.500 -59.000 -9.500 0.45",
+    "2026-05-31T01:05:50 SEND status",
+    "2026-05-31T01:05:50 SEND stop",
+    "2026-05-31T01:05:50 SEND follow BotCT60731 2.0",
+    "2026-05-31T01:05:50 FOLLOW_ENTITY_ID 15628",
+    "2026-05-31T01:05:50 TARGET_MOVE pos=(-2.5, -59.0, -5.5)",
+    "2026-05-31T01:05:54 SEND stop",
+    "2026-05-31T01:05:54 SEND follow_entity 15628 2.0",
+    "2026-05-31T01:05:57 SEND stop",
+    "2026-05-31T01:05:57 SEND pve BotCT60731",
+    "2026-05-31T01:05:59 SEND stop",
+    "2026-05-31T01:05:59 SEND cpvp BotCT60731",
+    "2026-05-31T01:06:01 SEND stop",
+    "2026-05-31T01:06:02 SEND create_bot BotCS60731 Owner",
+    "2026-05-31T01:06:02 SEND squad create sq60731 BotCS60731",
+    "2026-05-31T01:06:02 SEND squad status sq60731",
+    "2026-05-31T01:06:02 SEND squad pve sq60731 guard:BotCD60731 radius:8",
+    "2026-05-31T01:06:04 SEND squad stop sq60731",
+    "2026-05-31T01:06:04 SEND squad disband sq60731",
+    "2026-05-31T01:06:04 SEND spuad status typo",
+    "2026-05-31T01:06:04 SEND shutdown"
+  ],
+  "initial_position": [
+    0.5,
+    -60.0,
+    -9.5
+  ],
+  "log_dir": "/Users/wuzhixiang/mccl/runs/botc/tmp/direct_integration_20260531_010531_60731",
+  "positions": [
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0149390641544596,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0165169448405504,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.011619165013835,
+      -60.0,
+      -9.5
+    ],
+    [
+      1.9258074920879449,
+      -60.0,
+      -9.5
+    ],
+    [
+      1.8564747787407259,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.2565019293215602,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.2203571517660756,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0344500361791584,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.061857617242785,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0367183420743102,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0367183420743102,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.6093581500800699,
+      -60.0,
+      -7.891017742949628
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.7826753035002079,
+      -60.0,
+      -6.21735702715281
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ],
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.5,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.9623778494785075,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0149390641544596,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0165169448405504,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.011619165013835,
+      -60.0,
+      -9.5
+    ],
+    [
+      1.9258074920879449,
+      -60.0,
+      -9.5
+    ],
+    [
+      1.8564747787407259,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.2565019293215602,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.2203571517660756,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0344500361791584,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.061857617242785,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0367183420743102,
+      -60.0,
+      -9.5
+    ],
+    [
+      2.0367183420743102,
+      -60.0,
+      -9.5
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.8059765532842219,
+      -60.0,
+      -8.594040646930324
+    ],
+    [
+      0.6093581500800699,
+      -60.0,
+      -7.891017742949628
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.0380380066138637,
+      -60.0,
+      -7.101215800869531
+    ],
+    [
+      1.7826753035002079,
+      -60.0,
+      -6.21735702715281
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ],
+    [
+      2.2069298112839406,
+      -60.0,
+      -5.7930833977281395
+    ]
+  ],
+  "started_at": 1780160731.7916648,
+  "step_final_position": [
+    1.9162391079176457,
+    -60.0,
+    -9.5
+  ],
+  "step_target": [
+    2.5,
+    -59.0,
+    -9.5
+  ],
+  "target_entity_id": 15628,
+  "target_username": "BotCT60731",
+  "username": "BotCD60731"
+}

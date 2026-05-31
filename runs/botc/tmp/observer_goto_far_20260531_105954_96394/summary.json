@@ -1,0 +1,20 @@
+{
+  "log": "runs/botc/tmp/observer_goto_far_20260531_105954_96394/botc.log",
+  "root_name": "Root96394",
+  "observer_name": "Obs96394",
+  "observer_before": null,
+  "observer_after": [
+    -4.743289595654118,
+    -62.84840800035453,
+    1.3874739133457028
+  ],
+  "interesting_tail": [
+    "2026-05-31 10:59:58,990 INFO botc.minecraft: received !goto from unknown: 85 -60 -252",
+    "2026-05-31 10:59:58,992 INFO botc.minecraft: movement debug task=goto bot_pos=(-5.5, -63.0, 2.5) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/24 [id=25311 name='Obs96394' uuid=a188152d pos=(-8.5, -60.0, 6.5)] mapped_names=[Obs96394,Root96394]",
+    "2026-05-31 10:59:59,995 INFO botc.minecraft: movement debug task=goto bot_pos=(-4.743289595654118, -63.0, 1.3874739133457028) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=True vy=0.00 chunks=9 entities=players=1/5 [id=25311 name='Obs96394' uuid=a188152d pos=(-8.5, -60.0, 6.5)] mapped_names=[Obs96394,Root96394]",
+    "2026-05-31 11:00:01,092 INFO botc.minecraft: movement debug task=goto bot_pos=(-4.743289595654118, -62.84840800035453, 1.3874739133457028) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=False vy=-1.14 chunks=9 entities=players=1/5 [id=25311 name='Obs96394' uuid=a188152d pos=(-8.5, -60.0, 6.5)] mapped_names=[Obs96394,Root96394]",
+    "2026-05-31 11:00:07,064 INFO botc.minecraft: movement debug task=goto bot_pos=(-4.743289595654118, -62.84840800035453, 1.3874739133457028) target=(85.0, -60.0, -252.0) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=(85, -60, -252) physics=True ground=False vy=-2.17 chunks=9 entities=players=1/5 [id=25311 name='Obs96394' uuid=a188152d pos=(-8.5, -60.0, 6.5)] mapped_names=[Obs96394,Root96394]",
+    "2026-05-31 11:00:07,114 DEBUG botc.minecraft: bot action !status completed in 0.000s result=BotC predicted_pos=(-4.743289595654118, -62.84840800035453, 1.3874739133457028) server_pos=(-5.5, -63.0, 2.5) last_move=211062.583 last_sync=211057.997 hp=20.0 food=20 hotbar=0 ...",
+    "2026-05-31 11:00:07,114 INFO botc.minecraft: console command status result: BotC predicted_pos=(-4.743289595654118, -62.84840800035453, 1.3874739133457028) server_pos=(-5.5, -63.0, 2.5) last_move=211062.583 last_sync=211057.997 hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0"
+  ]
+}

@@ -1,0 +1,285 @@
+# 2026-05-25 DashCA Work
+
+## Work Log
+
+- Continued DashCA debugging and implementation work on 2026-05-25.
+- Implemented DashCA defense and damage checks:
+  - Extreme mode runs an isolated `tickAutoDefend` pass before target/action planning when auto-defend is enabled.
+  - DashCA crystal candidates check target damage, self damage, `maxSelfDamage`, and anti-suicide thresholds before being selected.
+  - DashCA anchor candidates check target damage, self damage, `maxSelfDamage`, and anti-suicide thresholds before being selected.
+  - Reachable anchor plans re-check self damage from the final action stand position before accepting the plan.
+  - Candidate and plan logs include damage rejection counts, `planSelfDamage`, `maxSelfDamage`, and whether defense ran.
+- Reduced DashCA lag:
+  - Placement debug logging is disabled by default and only runs with JVM property `mcclient.debugPlacement=true`.
+  - DashCA stores and follows a partial A* approach path in phase 4 instead of recalculating a partial path every tick.
+  - Reduced route-aware anchor planning attempts from 12 anchors / 48 stands to 6 anchors / 18 stands per planning pass.
+  - Reduced A* node budget to 4500 for full paths and 2500 for partial approach paths.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Investigated DashCA sometimes teleporting onto an enemy's head.
+  - Found the DashCA path/body-clearance checks only tested block collision, not living entity collision.
+  - Found the partial approach fallback used the target entity's own position as the path goal, which can route into the target's occupied space.
+- Updated DashCA movement safety:
+  - Dash body clearance now rejects path samples that intersect any living entity.
+  - A* stand nodes now also require entity-free body space.
+  - Partial approach paths now target safe stand candidates around the enemy instead of the enemy's exact position.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Added targeted runtime instrumentation for DashCA teleporting onto entity heads:
+  - `sendExtremePosition` now checks the destination body box against nearby living entities.
+  - It logs `head teleport risk` when the destination horizontally overlaps an entity and is within the entity head band or intersects its body.
+  - This log runs even when general placement debug logging is disabled.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed DashCA A* path execution feeling like it never triggers:
+  - Logs showed DashCA entered phase 1 with a long A* path, but it only consumed one path waypoint per tick.
+  - DashCA now consumes multiple A* waypoints in one tick up to the configured `dashCaSpeed` distance budget.
+  - If the remaining tick budget does not reach the next waypoint, DashCA moves partway along the edge instead of waiting for the next tick.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Read all repository Markdown files:
+  - `IMPORTANT.md`
+  - `dlog/2026-05-24-cpvp-anchor-fix.md`
+  - `dlog/2026-05-25-dashca-work.md`
+  - `mcclientmod/BOT_PYTHON_API.md`
+  - `mcclientmod/FABRIC_API_SUMMARY.md`
+  - `mcclientmod/mcclient/BUILD_SUCCESS.md`
+  - `pymcclient/README.md`
+  - `pymcclient/.pytest_cache/README.md`
+- Confirmed project notes treat Minecraft Java `1.21.11` as a real target version/protocol, and kept the project on that assumption.
+- Fixed a DashCA A* startup regression:
+  - DashCA sequence startup now consumes the planned A* path immediately instead of taking the first move directly toward the final action position.
+  - This prevents a valid A* route from being bypassed by a blocked direct-line dash.
+- Fixed related DashCA path abort semantics:
+  - Blocked route samples now reset and report failure instead of reporting path completion.
+  - This avoids phase transitions after a reset caused by a blocked path.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Tried `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava` in the sandbox; Gradle could not start because it could not determine a usable wildcard IP.
+- Retried the same compile outside the sandbox:
+  - `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" compileClientJava`
+  - Result: build successful.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Re-read all repository Markdown files before this pass:
+  - `IMPORTANT.md`
+  - `dlog/2026-05-24-cpvp-anchor-fix.md`
+  - `dlog/2026-05-25-dashca-work.md`
+  - `mcclientmod/BOT_PYTHON_API.md`
+  - `mcclientmod/FABRIC_API_SUMMARY.md`
+  - `mcclientmod/mcclient/BUILD_SUCCESS.md`
+  - `pymcclient/README.md`
+  - `pymcclient/.pytest_cache/README.md`
+- Kept Minecraft Java `1.21.11` as the real target version/protocol assumption.
+- Fixed current Java client build breakage where `CrystalPvpManager.java` referenced `AStarPathfinder` but the source file was absent.
+- Restored `AStarPathfinder.java` as the shared DashCA A* utility and added a direct clear-route fast path before node expansion.
+- Fixed DashCA action fallback:
+  - When a crystal base exists but no reachable A* stand route can be found, DashCA now falls through to reachable anchor planning and partial approach movement instead of stopping immediately.
+- Fixed a possible null-list bug in `findExtremeAnchorCandidates` by returning an empty list for null targets.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Tried `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build` in the sandbox; Gradle could not start because it could not determine a usable wildcard IP.
+- Retried the same build outside the sandbox:
+  - `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`
+  - Result: build successful.
+- Ran focused Python version/API tests:
+  - `python -m pytest "/Users/wuzhixiang/mccl/pymcclient/tests/test_public_api.py"`
+  - Result: `2 passed`.
+- Investigated DashCA A* twitching after the first A* restore/fallback pass.
+- Fixed likely twitch source in DashCA phase 4 approach movement:
+  - Phase 4 is only partial A* approach movement and no longer restores old DashCA action yaw/pitch/slot when it completes or resets.
+  - This avoids repeated view/slot snapping during approach replanning.
+- Stabilized DashCA stand candidate generation:
+  - Removed per-call rotating candidate phase from `findExtremeStandCandidates`.
+  - Repeated A* replans now evaluate the same candidate lattice instead of selecting a different angular grid every tick.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Investigated the likely server-side cause of DashCA A* twitching:
+  - The server can reject long DashCA movement packets through or near walls, causing rubber-band corrections that look like repeatedly running into a wall.
+- Made DashCA A* execution server-safe:
+  - DashCA now follows A* paths in small movement packets instead of consuming a large `dashCaSpeed` distance in one tick.
+  - Per-packet movement is capped at about `0.42` blocks and per-tick route movement at about `1.05` blocks.
+  - This keeps high-level A* routing but avoids sending wall-clipping movement bursts.
+- Made A* routes less likely to cut through walls:
+  - Removed the long direct-route shortcut before node expansion.
+  - Diagonal A* neighbors now require a clear orthogonal intermediate route, preventing corner cutting through wall edges.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Investigated remaining DashCA twitching where A* could keep trying an unreachable stand position.
+- Made A* more conservative about server-reachable movement:
+  - Removed pure vertical A* neighbors so paths no longer plan straight upward/downward climbs in place.
+  - Limited horizontal neighbor height changes to one block up or one block down, avoiding large drops/climbs that the server can reject.
+  - A* now returns server-safe block-center waypoints instead of appending the original arbitrary target coordinate.
+- Added temporary DashCA stand blacklisting:
+  - If a route segment fails local clearance while following a path, that target stand block is skipped for about 80 ticks.
+  - Crystal, anchor, and approach route planning all skip temporarily failed stand blocks.
+- Made DashCA use the actual A* final waypoint as the action stand position and re-check reach/self-damage there.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed regression where A* would not move vertically enough after unreachable-stand tightening:
+  - Added stand-to-stand movement validation for adjacent A* nodes.
+  - One-block up/down moves now validate at the higher foot Y instead of sampling a diagonal through the support block.
+  - DashCA path execution now performs vertical adjustment in small packets before horizontal movement toward a higher/lower waypoint.
+  - This restores controlled vertical movement without reintroducing large drops or pure unreachable vertical jumps.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Reworked DashCA A* from ground/stand movement to flying-space movement:
+  - A* nodes now represent body-clear 3D space, not standable floor blocks.
+  - Neighbor expansion now covers 26 directions in space, including pure vertical and diagonal flying moves.
+  - Corner checks still require adjacent body-clear spaces so the route does not cut through wall corners.
+  - DashCA no longer splits movement into vertical-first then horizontal movement; it follows the 3D space segment directly in small server-safe packets.
+  - Extreme stand candidates no longer require a solid block below them, only a clear player body volume.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Investigated intermittent DashCA lag after switching A* to 26-direction flying-space search.
+- Reduced A* search cost:
+  - Lowered full-path node budget from 4500 to 1400 and partial-path budget from 2500 to 900.
+  - Added per-search caches for space/body collision checks, including quarter-block quantized body samples.
+  - Reused cached checks for corner validation and route validation within each A* run.
+  - Relaxed route sample spacing from 0.35 to 0.45 blocks to reduce repeated body checks while preserving wall checks.
+- Reduced DashCA per-tick A* attempts:
+  - Crystal route candidates capped at 6.
+  - Approach route candidates capped at 4.
+  - Anchor candidates capped at 3 anchors and 8 stand checks.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed `/cpvpdashca speed` appearing to have no effect after server-safe movement changes:
+  - DashCA per-tick movement budget now uses the configured `dashCaSpeed` again.
+  - Single movement packets remain capped at about `0.42` blocks to reduce server rubber-banding.
+  - Updated the command feedback text to explain that speed controls per-tick movement while packets remain small.
+- Checked linter diagnostics for `CrystalPvpManager.java` and `McclientClient.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed DashCA far-target approach sometimes moving vertically instead of chasing:
+  - Added a far-chase approach path that targets an intermediate point toward the enemy at the player's current Y when the target is more than 14 horizontal blocks away.
+  - Partial A* now scores fallback progress mostly by horizontal distance to the goal, with only a small vertical tie-breaker.
+  - Lowered A* vertical heuristic weight so flying paths do not over-prioritize matching target Y before closing horizontal distance.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed a DashCA movement state issue where vertical flying packets were always sent as on-ground:
+  - `sendExtremePosition` now marks packets as off-ground when the Y position changes.
+  - This should reduce cases where DashCA appears stuck until the player manually jumps once.
+- Added `/cpvpdashca avg <amount>`:
+  - `0` disables average-speed randomization.
+  - Values above `0` make the per-tick speed vary strongly around the configured average.
+- Added `/cpvpdashca time <amount>`:
+  - `0` disables the minimum arrival time limiter.
+  - Values above `0` cap per-tick speed by remaining path distance over remaining ticks.
+- Added `/cpvpdashca scramble <on/off>`:
+  - When enabled, DashCA adds safe lateral/vertical jitter while following paths.
+  - Scramble mode also rotates candidate stand positions so the final reachable range keeps shifting.
+- Checked linter diagnostics for `CrystalPvpManager.java` and `McclientClient.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Increased DashCA scramble amplitude substantially:
+  - Scramble approach now chooses orbit goals around the enemy at a random 20-32 block radius.
+  - Orbit goals add up to about 8 blocks of vertical variation and irregular angular offsets.
+  - If the selected orbit point is too close to the player, it flips to the opposite side at the maximum radius.
+  - Per-step jitter was increased while still requiring local route clearance and small movement packets.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Retuned scramble to keep the enemy reachable while still making large jumps:
+  - Scramble orbit radius is now about 5.2-6.8 blocks from the enemy instead of 20-32, keeping the bot near effective range.
+  - Each scramble orbit target tries to be at least 10 blocks from the current position by jumping to a large angle/opposite-side point.
+  - Scramble mode target search range was increased to 96 blocks so large evasive movement is less likely to lose the enemy.
+  - Scramble attack stand candidates now prefer reach near 4.25 blocks, close to the edge of valid interaction range.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Made flying A* feel less like grid/path walking:
+  - Added post-search path smoothing/string-pulling so DashCA flies directly to the farthest visible waypoint instead of stepping through every A* grid center.
+  - This keeps obstacle avoidance but removes unnecessary intermediate route nodes when open space is available.
+- Stopped DashCA movement control when no enemy target is found:
+  - If Extreme DashCA loses all targets, any active DashCA path/phase is reset immediately.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Changed scramble movement to choose random valid attack positions:
+  - Scramble approach now chooses from legal positions that can still reach the enemy instead of far orbit-only goals.
+  - Candidate scoring strongly prefers moves of at least 10 blocks from the current position, with random weighting for irregular movement.
+  - Scramble movement budget now ignores `avg`/`time` and uses maximum DashCA speed so it rushes to the chosen random valid position.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Reworked scramble again for duel behavior:
+  - Removed per-step scramble jitter entirely.
+  - Scramble mode now keeps the random valid attack-position selection but moves toward it directly.
+  - Scramble movement uses a 9-block packet step instead of the normal server-safe 0.42-block packet step.
+  - A* now returns the raw target directly when the 3D body-clear line is unobstructed, before running grid search.
+  - The A* search remains 3D space-based, using body-clear nodes and 26-direction neighbor expansion rather than standable ground nodes.
+- Checked linter diagnostics for `AStarPathfinder.java` and `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Added DashCA handling for targets enclosed by obsidian/bedrock:
+  - DashCA now explicitly calls the existing `isTargetEnclosed` check before normal crystal/anchor planning.
+  - Enclosed targets no longer use normal explosive DashCA routing, since explosion damage is likely blocked by the surround.
+  - If already in melee range, DashCA attempts melee.
+  - Otherwise it uses 3D A* to approach a body-clear melee position around the enclosed target.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Unified DashCA explosive planning:
+  - Added scored crystal candidate enumeration so DashCA can compare multiple crystal placements instead of only using the single best crystal base.
+  - Added a unified DashCA attack planner that evaluates both crystal and respawn-anchor candidates, validates reachable 3D A* paths, and selects the best reachable action by damage/self-damage/path score.
+  - DashCA now falls back to close chaos or approach movement only when the unified planner cannot find a valid reachable explosive action.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed survival-server hotbar rollback during DashCA actions:
+  - Root cause: CPVP/DashCA code changed the local selected hotbar slot with `setSelectedSlot`, but did not send a carried-item packet, so survival servers could still process actions using the old server-side slot and then resync/rollback the client inventory state.
+  - Added `selectHotbarSlot`, which updates the client slot and sends `ServerboundSetCarriedItemPacket`.
+  - Replaced all direct hotbar slot switches inside `CrystalPvpManager`, including DashCA crystal placement, anchor placement/charge/detonate, melee, obsidian, gapple, pearl, blink restore, and DashCA state restore.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Reduced repeated survival-server rollback from rejected DashCA positions/actions:
+  - Added detection for server position corrections after DashCA movement packets; if the player position differs too much from the last sent DashCA position, DashCA resets, temporarily blacklists the action stand, and forces normal small movement packets for a recovery window.
+  - Added a short settle delay before DashCA places/interacts after reaching an action position, giving the server time to accept or correct the last movement.
+  - Added action-position validation immediately before crystal/anchor actions: re-checks crystal/anchor block state, real click hit result, and eye-to-hit reach.
+  - Failed DashCA action blocks are temporarily blacklisted so the planner does not repeatedly choose a placement that the server keeps rejecting.
+  - DashCA close-range fallback now uses melee instead of the older blink/chaos fallback, avoiding instant teleport-interact-teleport-back packets in survival mode.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Restored DashCA close-range attack behavior based on duel feedback:
+  - DashCA now checks `isDashCaClose` before the unified planner and uses `runChaosCycle` immediately when close.
+  - If DashCA reaches close range during phase 1, it resets the path sequence and uses `runChaosCycle` instead of melee-only fallback.
+  - Updated both normal and scramble DashCA packet step caps to `10.0`, matching the observed single-packet movement limit.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Added wall-crossing guard for DashCA/ChaosCycle blink:
+  - Normal DashCA A* movement already samples the full route before each movement packet, so a 9-block move with a wall in the middle is blocked by `isDashRouteClear`.
+  - The restored `ChaosCycle` blink path did not have that route-clear check and could try to blink through a wall.
+  - `withExtremeBlink` now checks the full body route from the current position to the blink position before sending the teleport packet.
+  - If close-range `ChaosCycle` cannot blink because a wall blocks the route, DashCA continues into unified planning/A* approach instead of stopping immediately.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Reworked wall-blocked blink into fast 3D A* movement:
+  - `withExtremeBlink` now uses direct blink only when the full body route is clear.
+  - If a wall blocks the direct blink route, it computes a 3D A* path and sends fast movement packets along the path using the existing 10-block packet cap.
+  - The return-to-origin leg also uses the same direct-or-A* path helper, so it avoids clipping through walls on the way back.
+  - After A* reaches the nearest path waypoint, it sends a final checked segment to the exact blink/origin coordinate.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Added high-volume rollback diagnostics for survival testing:
+  - Placement debug logging is now enabled by default and writes JSONL entries to `.cursor/debug-b8d07d.log`.
+  - Added `ROLLBACK_MOVE` logs for every DashCA position/rotation packet, path-follow attempt, per-segment movement, and server correction detection context.
+  - Added `ROLLBACK_ROUTE` logs that identify the first blocked sample on a route, including the blocking block/entity when available.
+  - Added `ROLLBACK_BLINK` logs for direct blink, fast A* fallback, each blink A* segment, exact final-coordinate movement, action result, and return path failure.
+  - Added `ROLLBACK_ACTION` logs for crystal/anchor pre-action validation, reach distance, hit result, block state, hand item, and every useItemOn/attack decision.
+  - Added `ROLLBACK_SLOT`, `ROLLBACK_RESET`, and `ROLLBACK_BLOCKLIST` logs for carried-item slot packets, DashCA reset/restore, and temporary stand/action blacklisting.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Fixed issues identified from single-player rollback logs:
+  - Anchor candidates are now skipped if no non-glowstone detonator slot exists, preventing place/charge cycles that cannot explode.
+  - Anchor detonator selection now falls back to any non-glowstone hotbar item, including anchor/crystal/obsidian, instead of failing when no sword/empty/misc slot exists.
+  - DashCA planning now uses a conservative `4.05` reach cap against the actual hit result, while execution keeps the normal `4.35` cap.
+  - Crystal and anchor DashCA plans now validate the real placement hit position from the planned action position before being selected.
+  - Scramble preferred reach was reduced from the old edge value to stay inside the safer planning range.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Further optimized from the latest rollback log patterns:
+  - DashCA packet caps were reduced from exactly `10.0` to `9.75` to stay below the observed correction boundary while keeping near-10-block packet movement.
+  - Anchor blink/ChaosCycle now uses the real block-placement hit location as its interaction point instead of the anchor block center.
+  - DashCA anchor planning uses a stricter `3.65` reach cap against the actual placement hit, reducing `place block failed hit or reach` cases where the actual hit was around 4.4-4.6 blocks.
+  - Anchor self-damage scoring still uses the anchor explosion center, while movement reach uses the placement hit position.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Added cleanup for charged anchors that block DashCA routes:
+  - Latest logs showed DashCA selecting a valid plan, then immediately resetting because the first path segment was blocked by a previously placed charged respawn anchor.
+  - DashCA now scans nearby reachable charged anchors before normal planning and detonates them if doing so is safe and not in the Nether.
+  - Successful cleanup removes related temporary anchor/action failure entries so planning can recover instead of repeatedly selecting paths blocked by stale anchors.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+- Restored the earlier aggressive DashCA behavior after feedback that the latest conservative version stopped moving:
+  - Packet caps are back to `10.0`.
+  - DashCA planning reach is back to `4.35`.
+  - Anchor planning/blink uses the anchor center again instead of the stricter placement-hit point.
+  - Removed the pre-planning charged-anchor cleanup path that could steal the DashCA tick before movement.
+  - Kept the useful fixes that did not block movement: hotbar sync, wall-aware blink/A*, unified planner, and rollback diagnostics.
+- Checked linter diagnostics for `CrystalPvpManager.java`; no linter errors were reported.
+- Ran `"/Users/wuzhixiang/mccl/mcclientmod/mcclient/gradlew" build`; result: build successful.
+

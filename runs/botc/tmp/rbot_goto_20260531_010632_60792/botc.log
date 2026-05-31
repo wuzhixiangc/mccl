@@ -1,0 +1,1139 @@
+2026-05-31 01:06:32,893 INFO botc.minecraft: type 'op <playername>' in this terminal to allow history/system commands
+2026-05-31 01:06:32,893 DEBUG botc.minecraft: starting session host=localhost port=25566 username=Root60792 menu_slot=13 hotbar_slot=3 timeout=10.0
+2026-05-31 01:06:32,893 INFO botc.minecraft: connecting to localhost:25566 as Root60792
+2026-05-31 01:06:32,987 INFO botc.minecraft: connected
+2026-05-31 01:06:32,987 INFO botc.minecraft: using direct entry flow; skipping /login, hotbar item, and menu click
+2026-05-31 01:06:32,987 DEBUG botc.minecraft: set client poll timeout to 0.100s
+2026-05-31 01:06:32,987 INFO botc.minecraft: 用法: 游戏内输入 !chat <消息> 让 AI 公开回复；!tell <消息> 让 AI 私聊回复。
+2026-05-31 01:06:32,988 INFO botc.minecraft: 用法: 终端输入 chat <消息> 由 root bot 公开发言；tell <玩家> <消息> 由 root bot 私聊。
+2026-05-31 01:06:32,988 INFO botc.minecraft: entry flow complete; listening for !chat and !tell
+2026-05-31 01:06:33,533 INFO botc.minecraft: server switch detected
+2026-05-31 01:06:33,537 DEBUG botc.minecraft: extracted 2 text(s) from raw packet system_chat payload=38
+2026-05-31 01:06:33,537 DEBUG botc.minecraft: chat packet RawPacket yielded 2 text candidate(s)
+2026-05-31 01:06:33,538 DEBUG botc.minecraft: chat candidate: === Welcome to Skyblock! ===
+2026-05-31 01:06:33,539 DEBUG botc.minecraft: parse command found no command in text==== Welcome to Skyblock! ===
+2026-05-31 01:06:33,542 DEBUG botc.minecraft: ignored non-command text containing bang: === Welcome to Skyblock! ===
+2026-05-31 01:06:33,544 DEBUG botc.minecraft: chat candidate: "=== Welcome to Skyblock! ===
+2026-05-31 01:06:33,545 DEBUG botc.minecraft: parse command found no command in text="=== Welcome to Skyblock! ===
+2026-05-31 01:06:33,545 DEBUG botc.minecraft: ignored non-command text containing bang: "=== Welcome to Skyblock! ===
+2026-05-31 01:06:33,545 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:06:33,546 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 01:06:33,546 DEBUG botc.minecraft: chat candidate: ;Thi
+2026-05-31 01:06:33,546 DEBUG botc.minecraft: parse command found no command in text=;Thi
+2026-05-31 01:06:33,546 DEBUG botc.minecraft: chat candidate: This server uses a separate void dimension for skyblock.
+2026-05-31 01:06:33,546 DEBUG botc.minecraft: parse command found no command in text=This server uses a separate void dimension for skyblock.
+2026-05-31 01:06:33,547 DEBUG botc.minecraft: chat candidate: server uses a separate void dime
+2026-05-31 01:06:33,547 DEBUG botc.minecraft: parse command found no command in text=server uses a separate void dime
+2026-05-31 01:06:33,547 DEBUG botc.minecraft: chat candidate: uses a separate void dimension f
+2026-05-31 01:06:33,547 DEBUG botc.minecraft: parse command found no command in text=uses a separate void dimension f
+2026-05-31 01:06:33,548 DEBUG botc.minecraft: chat candidate: a separate void dimension for sk
+2026-05-31 01:06:33,548 DEBUG botc.minecraft: parse command found no command in text=a separate void dimension for sk
+2026-05-31 01:06:33,548 DEBUG botc.minecraft: chat candidate: separate void dimension for skyb
+2026-05-31 01:06:33,548 DEBUG botc.minecraft: parse command found no command in text=separate void dimension for skyb
+2026-05-31 01:06:33,549 DEBUG botc.minecraft: chat candidate: ;This server uses a separate void dimension for skyblock.
+2026-05-31 01:06:33,549 DEBUG botc.minecraft: parse command found no command in text=;This server uses a separate void dimension for skyblock.
+2026-05-31 01:06:33,549 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:06:33,550 DEBUG botc.minecraft: chat packet RawPacket yielded 7 text candidate(s)
+2026-05-31 01:06:33,550 DEBUG botc.minecraft: chat candidate: ;Use
+2026-05-31 01:06:33,550 DEBUG botc.minecraft: parse command found no command in text=;Use
+2026-05-31 01:06:33,551 DEBUG botc.minecraft: chat candidate: Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,551 DEBUG botc.minecraft: parse command found no command in text=Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,551 DEBUG botc.minecraft: ignored non-command text containing bang: Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,552 DEBUG botc.minecraft: chat candidate: /island create <name> to s
+2026-05-31 01:06:33,552 DEBUG botc.minecraft: parse command found no command in text=/island create <name> to s
+2026-05-31 01:06:33,552 DEBUG botc.minecraft: chat candidate: island create <name> to start your adventure
+2026-05-31 01:06:33,554 DEBUG botc.minecraft: parse command found no command in text=island create <name> to start your adventure
+2026-05-31 01:06:33,555 DEBUG botc.minecraft: chat candidate: create <name> to start your a
+2026-05-31 01:06:33,556 DEBUG botc.minecraft: parse command found no command in text=create <name> to start your a
+2026-05-31 01:06:33,558 DEBUG botc.minecraft: chat candidate: <name> to start your adventur
+2026-05-31 01:06:33,559 DEBUG botc.minecraft: parse command found no command in text=<name> to start your adventur
+2026-05-31 01:06:33,560 DEBUG botc.minecraft: chat candidate: ;Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,561 DEBUG botc.minecraft: parse command found no command in text=;Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,561 DEBUG botc.minecraft: ignored non-command text containing bang: ;Use /island create <name> to start your adventure!
+2026-05-31 01:06:33,562 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=44
+2026-05-31 01:06:33,562 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 01:06:33,562 DEBUG botc.minecraft: chat candidate: (You
+2026-05-31 01:06:33,562 DEBUG botc.minecraft: parse command found no command in text=(You
+2026-05-31 01:06:33,563 DEBUG botc.minecraft: chat candidate: You can create up to 3 islands.
+2026-05-31 01:06:33,563 DEBUG botc.minecraft: parse command found no command in text=You can create up to 3 islands.
+2026-05-31 01:06:33,563 DEBUG botc.minecraft: chat candidate: can create up to 3 islands
+2026-05-31 01:06:33,563 DEBUG botc.minecraft: parse command found no command in text=can create up to 3 islands
+2026-05-31 01:06:33,563 DEBUG botc.minecraft: chat candidate: (You can create up to 3 islands.
+2026-05-31 01:06:33,564 DEBUG botc.minecraft: parse command found no command in text=(You can create up to 3 islands.
+2026-05-31 01:06:33,564 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=50
+2026-05-31 01:06:33,564 DEBUG botc.minecraft: chat packet RawPacket yielded 4 text candidate(s)
+2026-05-31 01:06:33,565 DEBUG botc.minecraft: chat candidate: .Use
+2026-05-31 01:06:33,565 DEBUG botc.minecraft: parse command found no command in text=.Use
+2026-05-31 01:06:33,565 DEBUG botc.minecraft: chat candidate: Use /island help to see all commands.
+2026-05-31 01:06:33,565 DEBUG botc.minecraft: parse command found no command in text=Use /island help to see all commands.
+2026-05-31 01:06:33,565 DEBUG botc.minecraft: chat candidate: /island help to see all co
+2026-05-31 01:06:33,566 DEBUG botc.minecraft: parse command found no command in text=/island help to see all co
+2026-05-31 01:06:33,566 DEBUG botc.minecraft: chat candidate: .Use /island help to see all commands.
+2026-05-31 01:06:33,566 DEBUG botc.minecraft: parse command found no command in text=.Use /island help to see all commands.
+2026-05-31 01:06:33,567 DEBUG botc.minecraft: server position sync previous=None position=(-5.5, -61.0, -0.5) grounded=False
+2026-05-31 01:06:33,568 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 01:06:33,569 INFO botc.minecraft: window items id=0 state=1 slots=0
+2026-05-31 01:06:33,574 INFO botc.minecraft: queued console command debug on
+2026-05-31 01:06:33,575 DEBUG botc.minecraft: dequeued bot action !debug sender=None remaining_actions=0
+2026-05-31 01:06:33,575 DEBUG botc.minecraft: executing bot action !debug args=on
+2026-05-31 01:06:33,575 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:33,575 DEBUG botc.minecraft: execute_bot_action kind=debug parsed_args=['on']
+2026-05-31 01:06:33,575 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:33,576 INFO botc.minecraft: movement debug debug toggled enabled=True
+2026-05-31 01:06:33,576 DEBUG botc.minecraft: bot action !debug completed in 0.001s result=Move debug enabled.
+2026-05-31 01:06:33,576 INFO botc.minecraft: console command debug result: Move debug enabled.
+2026-05-31 01:06:33,576 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=6 entities=players=0/0 [no tracked players] mapped_names=[Root60792,awndawd]
+2026-05-31 01:06:34,623 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[Root60792,awndawd]
+2026-05-31 01:06:34,652 INFO botc.minecraft: queued console command show_logs on
+2026-05-31 01:06:34,665 DEBUG botc.minecraft: dequeued bot action !show_logs sender=None remaining_actions=0
+2026-05-31 01:06:34,667 DEBUG botc.minecraft: executing bot action !show_logs args=on
+2026-05-31 01:06:34,668 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:34,668 DEBUG botc.minecraft: execute_bot_action kind=show_logs parsed_args=['on']
+2026-05-31 01:06:34,668 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:34,668 INFO botc.minecraft: movement debug show_logs toggled enabled=True
+2026-05-31 01:06:34,669 DEBUG botc.minecraft: bot action !show_logs completed in 0.002s result=Task logs enabled.
+2026-05-31 01:06:34,669 INFO botc.minecraft: console command show_logs result: Task logs enabled.
+2026-05-31 01:06:35,665 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[Root60792,awndawd]
+2026-05-31 01:06:35,711 INFO botc.minecraft: queued console command status 
+2026-05-31 01:06:35,713 DEBUG botc.minecraft: dequeued bot action !status sender=None remaining_actions=0
+2026-05-31 01:06:35,714 DEBUG botc.minecraft: executing bot action !status args=
+2026-05-31 01:06:35,714 DEBUG botc.minecraft: parsed args message= args=[]
+2026-05-31 01:06:35,715 DEBUG botc.minecraft: execute_bot_action kind=status parsed_args=[]
+2026-05-31 01:06:35,715 DEBUG botc.minecraft: bot action !status completed in 0.001s result=BotC pos=(-5.5, -61.0, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:35,716 INFO botc.minecraft: console command status result: BotC pos=(-5.5, -61.0, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:36,716 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[Root60792,awndawd]
+2026-05-31 01:06:36,721 INFO botc.minecraft: queued console command create_rbot RBot60792
+2026-05-31 01:06:36,818 INFO botc.minecraft: create_bot debug dequeued sender=None message=RBot60792 remaining_actions=0
+2026-05-31 01:06:36,819 DEBUG botc.minecraft: dequeued bot action !create_rbot sender=None remaining_actions=0
+2026-05-31 01:06:36,819 DEBUG botc.minecraft: executing bot action !create_rbot args=RBot60792
+2026-05-31 01:06:36,820 INFO botc.minecraft: create_bot debug execute start sender=None message=RBot60792 prefix=console
+2026-05-31 01:06:36,820 DEBUG botc.minecraft: parsed args message=RBot60792 args=['RBot60792']
+2026-05-31 01:06:36,821 DEBUG botc.minecraft: create_bot debug parsed args sender=None argc=1 args=['RBot60792'] original=RBot60792
+2026-05-31 01:06:36,821 DEBUG botc.minecraft: create_bot debug validating name=RBot60792 owner= sender=None
+2026-05-31 01:06:36,821 DEBUG botc.minecraft: create_bot debug lock acquired key=rbot60792 owner_key= existing_bots=[] active_owners=[]
+2026-05-31 01:06:36,822 INFO botc.minecraft: create_bot debug registered managed bot name=RBot60792 owner= key=rbot60792 managed_count=1 active_owner_bot=None
+2026-05-31 01:06:36,822 DEBUG botc.minecraft: create_bot debug child start requested name=RBot60792 owner= existing_thread=False stop_set=False root_stop_set=False
+2026-05-31 01:06:36,823 INFO botc.minecraft: child bot RBot60792 connecting to localhost:25566 for owner 
+2026-05-31 01:06:36,823 DEBUG botc.minecraft: create_bot debug child thread started name=RBot60792 owner= thread=botc-child-RBot60792 alive=True
+2026-05-31 01:06:36,824 INFO botc.minecraft: create_bot debug start returned name=RBot60792 owner= ready=False last_error=none thread_alive=True
+2026-05-31 01:06:36,824 INFO botc.minecraft: created managed bot name=RBot60792 owner= operator_only=True
+2026-05-31 01:06:36,824 DEBUG botc.minecraft: bot action !create_rbot completed in 0.005s result=Created operator bot RBot60792. Use !ctrl_bot RBot60792 <operation>.
+2026-05-31 01:06:36,825 INFO botc.minecraft: console command create_rbot result: Created operator bot RBot60792. Use !ctrl_bot RBot60792 <operation>.
+2026-05-31 01:06:36,925 INFO botc.minecraft: child bot RBot60792 connected
+2026-05-31 01:06:36,926 INFO botc.minecraft: child bot RBot60792 using direct entry flow; skipping login/menu
+2026-05-31 01:06:36,927 DEBUG botc.minecraft: set client poll timeout to 0.100s
+2026-05-31 01:06:36,927 INFO botc.minecraft: child bot RBot60792 entry flow complete
+2026-05-31 01:06:37,028 DEBUG botc.minecraft: remembered outbound echo guard entries=1 text=RBot60792: ready.
+2026-05-31 01:06:37,029 DEBUG botc.minecraft: sending reply kind=ctrl_bot target= len=17 text=RBot60792: ready.
+2026-05-31 01:06:37,029 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:37,052 INFO botc.minecraft: queued console command ctrl_bot RBot60792 debug on
+2026-05-31 01:06:37,131 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:06:37,132 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60792 debug on
+2026-05-31 01:06:37,132 DEBUG botc.minecraft: parsed args message=RBot60792 debug on args=['RBot60792', 'debug', 'on']
+2026-05-31 01:06:37,132 INFO botc.minecraft: queued child bot action bot=RBot60792 owner= op=debug args=on queue_size=1 ready=True last_error=none
+2026-05-31 01:06:37,132 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60792 op=debug sender=None
+2026-05-31 01:06:37,133 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued debug for RBot60792.
+2026-05-31 01:06:37,133 INFO botc.minecraft: console command ctrl_bot result: Queued debug for RBot60792.
+2026-05-31 01:06:37,231 INFO botc.minecraft: executing child bot action bot=RBot60792 owner= op=debug args=on
+2026-05-31 01:06:37,232 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:37,232 DEBUG botc.minecraft: execute_bot_action kind=debug parsed_args=['on']
+2026-05-31 01:06:37,232 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:37,232 INFO botc.minecraft: movement debug debug toggled enabled=True
+2026-05-31 01:06:37,233 INFO botc.minecraft: completed child bot action bot=RBot60792 op=debug elapsed=0.002s result=Move debug enabled.
+2026-05-31 01:06:37,233 INFO botc.minecraft: movement debug task=None bot_pos=None target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=0 entities=players=0/0 [no tracked players] mapped_names=[]
+2026-05-31 01:06:37,235 DEBUG botc.minecraft: remembered outbound echo guard entries=2 text=RBot60792: Move debug enabled.
+2026-05-31 01:06:37,236 DEBUG botc.minecraft: sending reply kind=debug target=None len=30 text=RBot60792: Move debug enabled.
+2026-05-31 01:06:37,236 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:37,266 INFO botc.minecraft: queued console command ctrl_bot RBot60792 show_logs on
+2026-05-31 01:06:37,338 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:06:37,338 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60792 show_logs on
+2026-05-31 01:06:37,339 DEBUG botc.minecraft: parsed args message=RBot60792 show_logs on args=['RBot60792', 'show_logs', 'on']
+2026-05-31 01:06:37,339 INFO botc.minecraft: queued child bot action bot=RBot60792 owner= op=show_logs args=on queue_size=1 ready=True last_error=none
+2026-05-31 01:06:37,339 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60792 op=show_logs sender=None
+2026-05-31 01:06:37,339 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued show_logs for RBot60792.
+2026-05-31 01:06:37,339 INFO botc.minecraft: console command ctrl_bot result: Queued show_logs for RBot60792.
+2026-05-31 01:06:37,436 INFO botc.minecraft: executing child bot action bot=RBot60792 owner= op=show_logs args=on
+2026-05-31 01:06:37,436 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:37,437 DEBUG botc.minecraft: execute_bot_action kind=show_logs parsed_args=['on']
+2026-05-31 01:06:37,437 DEBUG botc.minecraft: parsed args message=on args=['on']
+2026-05-31 01:06:37,437 INFO botc.minecraft: movement debug show_logs toggled enabled=True
+2026-05-31 01:06:37,437 INFO botc.minecraft: completed child bot action bot=RBot60792 op=show_logs elapsed=0.002s result=Task logs enabled.
+2026-05-31 01:06:37,441 DEBUG botc.minecraft: remembered outbound echo guard entries=3 text=RBot60792: Task logs enabled.
+2026-05-31 01:06:37,441 DEBUG botc.minecraft: sending reply kind=show_logs target=None len=29 text=RBot60792: Task logs enabled.
+2026-05-31 01:06:37,442 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:37,479 INFO botc.minecraft: queued console command ctrl_bot RBot60792 status
+2026-05-31 01:06:37,481 DEBUG botc.minecraft: extracted 25 text(s) from raw packet system_chat payload=286
+2026-05-31 01:06:37,482 DEBUG botc.minecraft: chat packet RawPacket yielded 25 text candidate(s)
+2026-05-31 01:06:37,483 DEBUG botc.minecraft: chat candidate: with
+2026-05-31 01:06:37,483 DEBUG botc.minecraft: parse command found no command in text=with
+2026-05-31 01:06:37,483 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,484 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,484 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,484 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,484 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,485 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,485 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,485 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,485 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: chat candidate: /tell RBot60792
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: parse command found no command in text=/tell RBot60792
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,486 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,487 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,487 DEBUG botc.minecraft: chat candidate: RBot60792
+2026-05-31 01:06:37,487 DEBUG botc.minecraft: parse command found no command in text=RBot60792
+2026-05-31 01:06:37,487 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,487 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,488 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,488 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,488 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,488 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,489 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,489 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,489 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,489 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,489 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,490 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,490 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,490 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,490 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: chat candidate: color
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: parse command found no command in text=color
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: chat candidate: yellow
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: parse command found no command in text=yellow
+2026-05-31 01:06:37,491 DEBUG botc.minecraft: chat candidate: transl
+2026-05-31 01:06:37,492 DEBUG botc.minecraft: parse command found no command in text=transl
+2026-05-31 01:06:37,492 DEBUG botc.minecraft: chat candidate: translate
+2026-05-31 01:06:37,492 DEBUG botc.minecraft: parse command found no command in text=translate
+2026-05-31 01:06:37,492 DEBUG botc.minecraft: chat candidate: multiplayer.player.joined
+2026-05-31 01:06:37,492 DEBUG botc.minecraft: parse command found no command in text=multiplayer.player.joined
+2026-05-31 01:06:37,493 DEBUG botc.minecraft: chat candidate: PD6O_KI
+2026-05-31 01:06:37,493 DEBUG botc.minecraft: parse command found no command in text=PD6O_KI
+2026-05-31 01:06:37,493 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:06:37,493 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60792 status
+2026-05-31 01:06:37,494 DEBUG botc.minecraft: parsed args message=RBot60792 status args=['RBot60792', 'status']
+2026-05-31 01:06:37,494 INFO botc.minecraft: queued child bot action bot=RBot60792 owner= op=status args= queue_size=1 ready=True last_error=none
+2026-05-31 01:06:37,494 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60792 op=status sender=None
+2026-05-31 01:06:37,495 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued status for RBot60792.
+2026-05-31 01:06:37,495 INFO botc.minecraft: console command ctrl_bot result: Queued status for RBot60792.
+2026-05-31 01:06:37,497 INFO botc.minecraft: child bot RBot60792 server switch detected
+2026-05-31 01:06:37,498 INFO botc.minecraft: executing child bot action bot=RBot60792 owner= op=status args=
+2026-05-31 01:06:37,499 DEBUG botc.minecraft: parsed args message= args=[]
+2026-05-31 01:06:37,500 DEBUG botc.minecraft: execute_bot_action kind=status parsed_args=[]
+2026-05-31 01:06:37,500 INFO botc.minecraft: completed child bot action bot=RBot60792 op=status elapsed=0.003s result=BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,501 DEBUG botc.minecraft: remembered outbound echo guard entries=4 text=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,501 DEBUG botc.minecraft: sending reply kind=status target=None len=87 text=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,502 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:37,503 DEBUG botc.minecraft: extracted 2 text(s) from raw packet system_chat payload=38
+2026-05-31 01:06:37,503 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:06:37,504 DEBUG botc.minecraft: extracted 7 text(s) from raw packet system_chat payload=63
+2026-05-31 01:06:37,504 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=44
+2026-05-31 01:06:37,505 DEBUG botc.minecraft: extracted 4 text(s) from raw packet system_chat payload=50
+2026-05-31 01:06:37,506 DEBUG botc.minecraft: server position sync previous=None position=(2.5, -63.0, -0.5) grounded=False
+2026-05-31 01:06:37,508 DEBUG botc.minecraft: extracted 20 text(s) from raw packet player_chat payload=275
+2026-05-31 01:06:37,508 DEBUG botc.minecraft: chat packet RawPacket yielded 20 text candidate(s)
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: chat candidate: RBot60792: ready.
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: ready. incoming=RBot60792: ready.
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: ignored outbound echo: RBot60792: ready.
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,509 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: chat candidate: /tell Root60792
+2026-05-31 01:06:37,510 DEBUG botc.minecraft: parse command found no command in text=/tell Root60792
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: chat candidate: Root60792
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: parse command found no command in text=Root60792
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,511 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,512 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,513 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,513 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,514 DEBUG botc.minecraft: extracted 20 text(s) from raw packet player_chat payload=288
+2026-05-31 01:06:37,514 DEBUG botc.minecraft: chat packet RawPacket yielded 20 text candidate(s)
+2026-05-31 01:06:37,514 DEBUG botc.minecraft: chat candidate: RBot60792: Move debug enabled.
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: Move debug enabled. incoming=RBot60792: Move debug enabled.
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: ignored outbound echo: RBot60792: Move debug enabled.
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,515 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: chat candidate: /tell Root60792
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=/tell Root60792
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: chat candidate: Root60792
+2026-05-31 01:06:37,516 DEBUG botc.minecraft: parse command found no command in text=Root60792
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,517 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,518 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,518 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,518 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,518 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,518 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=287
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: chat packet RawPacket yielded 21 text candidate(s)
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: chat candidate: O#
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: parse command found no command in text=O#
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: chat candidate: RBot60792: Task logs enabled.
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: Task logs enabled. incoming=RBot60792: Task logs enabled.
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: ignored outbound echo: RBot60792: Task logs enabled.
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:06:37,519 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,520 DEBUG botc.minecraft: chat candidate: /tell Root60792
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: parse command found no command in text=/tell Root60792
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: chat candidate: Root60792
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: parse command found no command in text=Root60792
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,521 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,522 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,523 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,523 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,523 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: extracted 41 text(s) from raw packet player_chat payload=345
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: chat packet RawPacket yielded 41 text candidate(s)
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: chat candidate: O#e
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: parse command found no command in text=O#e
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: chat candidate: WRBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: parse command found no command in text=WRBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: chat candidate: RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,524 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: ignored outbound echo: RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: chat candidate: Bot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None contain
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=Bot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None contain
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: ignored outbound echo: Bot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None contain
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: chat candidate: ot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=ot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: ignored outbound echo: ot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: chat candidate: 0792: BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=0792: BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,525 DEBUG botc.minecraft: ignored outbound echo: 0792: BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,526 DEBUG botc.minecraft: chat candidate: 792: BotC pos=None hp=None food=None hotbar=0 in
+2026-05-31 01:06:37,526 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=792: BotC pos=None hp=None food=None hotbar=0 in
+2026-05-31 01:06:37,526 DEBUG botc.minecraft: ignored outbound echo: 792: BotC pos=None hp=None food=None hotbar=0 in
+2026-05-31 01:06:37,526 DEBUG botc.minecraft: chat candidate: 92: BotC pos=None hp=None food=None hotbar=0 inventory=
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=92: BotC pos=None hp=None food=None hotbar=0 inventory=
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: ignored outbound echo: 92: BotC pos=None hp=None food=None hotbar=0 inventory=
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: chat candidate: 2: BotC pos=None hp=None food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=2: BotC pos=None hp=None food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: ignored outbound echo: 2: BotC pos=None hp=None food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: chat candidate: : BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=: BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: ignored outbound echo: : BotC pos=None hp=None food=None hotbar=0 invento
+2026-05-31 01:06:37,527 DEBUG botc.minecraft: chat candidate: BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: ignored outbound echo: BotC pos=None hp=None food=None hotbar=0 inventory=0 wind
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: chat candidate: BotC pos=None hp=None food=None
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=BotC pos=None hp=None food=None
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: ignored outbound echo: BotC pos=None hp=None food=None
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: chat candidate: otC pos=None hp=None food=None hotbar=0 inventory=0 window=None co
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=otC pos=None hp=None food=None hotbar=0 inventory=0 window=None co
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: ignored outbound echo: otC pos=None hp=None food=None hotbar=0 inventory=0 window=None co
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: chat candidate: pos=None hp=None food=None hotbar=0 inventory=0 window=None contai
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=pos=None hp=None food=None hotbar=0 inventory=0 window=None contai
+2026-05-31 01:06:37,528 DEBUG botc.minecraft: ignored outbound echo: pos=None hp=None food=None hotbar=0 inventory=0 window=None contai
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: chat candidate: pos=None hp=None food=None hotba
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=pos=None hp=None food=None hotba
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: ignored outbound echo: pos=None hp=None food=None hotba
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: chat candidate: None hp=None food=None hotbar=0 inventory=0 window=None conta
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=None hp=None food=None hotbar=0 inventory=0 window=None conta
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: ignored outbound echo: None hp=None food=None hotbar=0 inventory=0 window=None conta
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: chat candidate: hp=None food=None hotbar=0 inven
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=hp=None food=None hotbar=0 inven
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: ignored outbound echo: hp=None food=None hotbar=0 inven
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: chat candidate: None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,529 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: ignored outbound echo: None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: chat candidate: food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: ignored outbound echo: food=None hotbar=0 inventory=0 w
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: chat candidate: hotbar=0 inventory=0 window=None
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=hotbar=0 inventory=0 window=None
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: ignored outbound echo: hotbar=0 inventory=0 window=None
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: chat candidate: inventory=0 window=None containe
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=inventory=0 window=None containe
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: ignored outbound echo: inventory=0 window=None containe
+2026-05-31 01:06:37,530 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,531 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: chat candidate: /tell Root60792
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: parse command found no command in text=/tell Root60792
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: chat candidate: Root60792
+2026-05-31 01:06:37,532 DEBUG botc.minecraft: parse command found no command in text=Root60792
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,533 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: chat candidate: WRBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0 incoming=WRBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,534 DEBUG botc.minecraft: ignored outbound echo: WRBot60792: BotC pos=None hp=None food=None hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:37,542 INFO botc.minecraft: queued console command ctrl_bot RBot60792 goto 2.500 -60.000 -9.500 0.45
+2026-05-31 01:06:37,544 DEBUG botc.minecraft: extracted 20 text(s) from raw packet player_chat payload=275
+2026-05-31 01:06:37,545 DEBUG botc.minecraft: extracted 20 text(s) from raw packet player_chat payload=288
+2026-05-31 01:06:37,545 DEBUG botc.minecraft: extracted 21 text(s) from raw packet player_chat payload=287
+2026-05-31 01:06:37,546 DEBUG botc.minecraft: extracted 41 text(s) from raw packet player_chat payload=345
+2026-05-31 01:06:37,551 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:06:37,551 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60792 goto 2.500 -60.000 -9.500 0.45
+2026-05-31 01:06:37,552 DEBUG botc.minecraft: parsed args message=RBot60792 goto 2.500 -60.000 -9.500 0.45 args=['RBot60792', 'goto', '2.500', '-60.000', '-9.500', '0.45']
+2026-05-31 01:06:37,552 INFO botc.minecraft: queued child bot action bot=RBot60792 owner= op=goto args=2.500 -60.000 -9.500 0.45 queue_size=1 ready=True last_error=none
+2026-05-31 01:06:37,552 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60792 op=goto sender=None
+2026-05-31 01:06:37,552 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.000s result=Queued goto for RBot60792.
+2026-05-31 01:06:37,552 INFO botc.minecraft: console command ctrl_bot result: Queued goto for RBot60792.
+2026-05-31 01:06:37,552 INFO botc.minecraft: executing child bot action bot=RBot60792 owner= op=goto args=2.500 -60.000 -9.500 0.45
+2026-05-31 01:06:37,552 DEBUG botc.minecraft: parsed args message=2.500 -60.000 -9.500 0.45 args=['2.500', '-60.000', '-9.500', '0.45']
+2026-05-31 01:06:37,552 DEBUG botc.minecraft: execute_bot_action kind=goto parsed_args=['2.500', '-60.000', '-9.500', '0.45']
+2026-05-31 01:06:37,553 DEBUG botc.minecraft: parsed args message=2.500 -60.000 -9.500 0.45 args=['2.500', '-60.000', '-9.500', '0.45']
+2026-05-31 01:06:37,553 INFO botc.minecraft: completed child bot action bot=RBot60792 op=goto elapsed=0.000s result=Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,553 INFO botc.minecraft: movement debug task=goto bot_pos=(2.5, -63.0, -0.5) target=(2.5, -60.0, -9.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:37,554 INFO botc.minecraft: movement debug A* planned start=(2, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=12 chunks=9
+2026-05-31 01:06:37,554 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,554 DEBUG botc.minecraft: remembered outbound echo guard entries=5 text=RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,554 DEBUG botc.minecraft: sending reply kind=goto target=None len=45 text=RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,554 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:37,555 INFO botc.minecraft: physics step task=goto distance=1.00 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=90.0 sent=True
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,555 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,556 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,556 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,556 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,556 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,557 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=1.00 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,558 INFO botc.minecraft: physics step task=goto distance=1.00 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=60.0 sent=True
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,558 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,559 DEBUG botc.minecraft: extracted 22 text(s) from raw packet player_chat payload=303
+2026-05-31 01:06:37,559 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,559 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,559 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,559 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: extracted 22 text(s) from raw packet player_chat payload=303
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: chat packet RawPacket yielded 22 text candidate(s)
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: chat candidate: RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: Goto target set to 2.5 -60.0 -9.5. incoming=RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: ignored outbound echo: RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,560 DEBUG botc.minecraft: chat candidate: Goto target set to 2.5 -60.0 -9.
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: Goto target set to 2.5 -60.0 -9.5. incoming=Goto target set to 2.5 -60.0 -9.
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: ignored outbound echo: Goto target set to 2.5 -60.0 -9.
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: chat candidate: click_e
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: parse command found no command in text=click_e
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: chat candidate: click_ev
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: parse command found no command in text=click_ev
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: chat candidate: click_event
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: parse command found no command in text=click_event
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: chat candidate: action
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: parse command found no command in text=action
+2026-05-31 01:06:37,561 DEBUG botc.minecraft: chat candidate: suggest_command
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=suggest_command
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: command
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=command
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: /tell Root60792
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=/tell Root60792
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: insert
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=insert
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: insertion
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=insertion
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: Root60792
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: parse command found no command in text=Root60792
+2026-05-31 01:06:37,562 DEBUG botc.minecraft: chat candidate: text
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=text
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: hover_ev
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=hover_ev
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: hover_event
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=hover_event
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: name
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=name
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: show_entity
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=show_entity
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: id
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: parse command found no command in text=id
+2026-05-31 01:06:37,563 DEBUG botc.minecraft: chat candidate: minecraft:player
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: parse command found no command in text=minecraft:player
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: chat candidate: uuid
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: parse command found no command in text=uuid
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: chat candidate: -RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: outbound echo matched stored=RBot60792: Goto target set to 2.5 -60.0 -9.5. incoming=-RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,564 DEBUG botc.minecraft: ignored outbound echo: -RBot60792: Goto target set to 2.5 -60.0 -9.5.
+2026-05-31 01:06:37,565 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.99 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,565 INFO botc.minecraft: physics step task=goto distance=0.99 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=30.0 sent=True
+2026-05-31 01:06:37,565 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.97 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,566 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,566 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.97 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,566 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,566 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.97 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,566 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,571 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.97 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,571 INFO botc.minecraft: physics step task=goto distance=0.97 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,571 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.95 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,571 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,571 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.95 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,572 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,572 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.95 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,572 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,577 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.95 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,577 INFO botc.minecraft: physics step task=goto distance=0.95 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,577 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.93 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,577 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,577 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.93 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,577 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,578 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.93 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,578 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,620 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.93 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,620 INFO botc.minecraft: physics step task=goto distance=0.93 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,620 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.76 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,620 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,620 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.76 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,620 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,621 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.76 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,621 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,670 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.49 step_distance=0.76 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,671 INFO botc.minecraft: physics step task=goto distance=0.76 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,671 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,671 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,671 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,671 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,671 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,672 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,672 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,672 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,672 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,672 INFO botc.minecraft: movement debug physics step budget empty target=(1.5, -63.0, -0.5)
+2026-05-31 01:06:37,719 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:37,719 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(1.5, -63.0, -0.5) distance=9.50 step_distance=0.56 path_len=12 physics=True chunks=9
+2026-05-31 01:06:37,720 INFO botc.minecraft: physics step task=goto distance=0.56 path=12 wp=(1, -63, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug A* pop waypoint=(1, -63, -1) horizontal_sq=0.136 lower=False floor_solid=True
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,720 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,721 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,722 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,771 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.51 step_distance=1.70 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,771 INFO botc.minecraft: physics step task=goto distance=1.70 path=11 wp=(0, -62, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,771 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,771 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,771 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,772 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,772 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,772 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,816 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,816 INFO botc.minecraft: physics step task=goto distance=1.54 path=11 wp=(0, -62, -1) vy=0.33 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:37,817 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.31 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,817 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,817 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.31 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,817 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,818 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.31 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,818 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,868 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.31 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,869 INFO botc.minecraft: physics step task=goto distance=1.31 path=11 wp=(0, -62, -1) vy=0.00 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:37,870 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.28 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,871 INFO botc.minecraft: physics step task=goto distance=1.28 path=11 wp=(0, -62, -1) vy=-0.08 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:37,871 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,872 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,872 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,872 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,921 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,923 INFO botc.minecraft: physics step task=goto distance=1.27 path=11 wp=(0, -62, -1) vy=-0.30 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:37,923 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.44 step_distance=1.38 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,924 INFO botc.minecraft: physics step task=goto distance=1.38 path=11 wp=(0, -62, -1) vy=0.00 ground=True yaw_err=0.0 sent=True
+2026-05-31 01:06:37,924 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,925 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,925 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,926 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,973 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.52 step_distance=1.54 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,974 INFO botc.minecraft: physics step task=goto distance=1.54 path=11 wp=(0, -62, -1) vy=0.33 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:37,974 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.30 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,975 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,976 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.30 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,976 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:37,977 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.30 path_len=11 physics=True chunks=9
+2026-05-31 01:06:37,977 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,020 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.40 step_distance=1.30 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,020 INFO botc.minecraft: physics step task=goto distance=1.30 path=11 wp=(0, -62, -1) vy=0.00 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:38,021 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,021 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,021 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,021 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,022 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,022 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,075 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.38 step_distance=1.27 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,076 INFO botc.minecraft: physics step task=goto distance=1.27 path=11 wp=(0, -62, -1) vy=-0.30 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:38,076 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.44 step_distance=1.37 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,077 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,077 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.44 step_distance=1.37 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,078 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,078 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.44 step_distance=1.37 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,078 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,123 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.44 step_distance=1.37 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,124 INFO botc.minecraft: physics step task=goto distance=1.37 path=11 wp=(0, -62, -1) vy=-0.23 ground=False yaw_err=0.0 sent=True
+2026-05-31 01:06:38,125 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,125 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,125 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,126 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,126 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,127 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,178 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,179 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.33,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:38,180 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,181 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.40,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:38,181 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,182 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,182 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,182 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,227 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,228 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.60,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:38,229 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:38,231 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:38,232 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,232 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.66,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:38,233 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,233 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,233 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,234 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,334 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,335 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.85,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:38,335 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,335 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,376 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,377 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-63.96,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:38,378 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:38,381 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:38,381 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,381 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.02,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:38,466 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,467 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.07,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:38,467 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,468 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,569 INFO botc.minecraft: movement debug task=goto bot_pos=(1.6683504743152295, -62.87984266759505, -0.5) target=(2.5, -60.0, -9.5) follow_player=None follow_entity=None stop=0.45 path_len=11 path_target=(2, -60, -10) physics=True ground=False vy=-1.30 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:38,570 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,571 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.18,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:38,571 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:38,575 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:38,575 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,576 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.24,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:38,676 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,677 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.29,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:38,678 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,678 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,770 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:38,779 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,780 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.39,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:38,781 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:38,784 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:38,785 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,785 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.43,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:38,887 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,888 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.48,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:38,888 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,888 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:38,990 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,990 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.57,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:38,990 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:38,993 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:38,993 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:38,994 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.62,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,076 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,077 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.66,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,077 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,078 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.70,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,078 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,082 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,083 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,083 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.75,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,083 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,084 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,111 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,111 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.83,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,112 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,112 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,213 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,214 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.91,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,214 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,217 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,217 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,218 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.94,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,312 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,313 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-64.98,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,313 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,313 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,374 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,375 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.05,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,375 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,379 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,379 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,380 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.09,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,465 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,466 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.12,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,466 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,467 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,568 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,569 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.19,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,569 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,569 INFO botc.minecraft: movement debug task=goto bot_pos=(1.6683504743152295, -62.87984266759505, -0.5) target=(2.5, -60.0, -9.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=False vy=-2.34 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:39,572 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,573 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,573 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.22,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,611 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,612 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.25,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,613 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,613 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,714 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,715 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.31,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,715 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,717 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,718 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,718 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.34,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,765 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,766 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.37,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,766 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,767 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:39,868 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:39,869 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,869 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.43,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:39,869 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:39,872 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:39,872 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,873 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.46,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:39,974 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,975 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.48,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:39,976 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:39,976 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,015 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,016 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.54,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,016 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,019 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,019 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,020 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.56,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,121 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,122 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.59,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,122 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,123 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,215 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,215 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.63,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,216 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,218 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,218 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,219 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.66,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,223 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,224 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.68,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,224 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,224 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,225 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,225 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,225 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,226 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,264 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,264 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.77,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,265 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,267 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,267 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,267 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.79,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,369 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,370 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.81,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,370 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,371 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.83,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,371 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,376 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,377 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,377 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.85,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,378 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,378 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,378 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,379 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,379 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,379 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,380 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,381 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,381 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,381 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,382 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,382 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,382 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,383 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,415 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,416 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-65.99,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,416 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,417 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,472 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,473 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.02,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,474 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,476 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,477 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,477 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.04,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,478 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,478 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,479 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,479 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,515 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,516 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.08,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,516 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,517 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,572 INFO botc.minecraft: movement debug task=goto bot_pos=(1.6683504743152295, -62.87984266759505, -0.5) target=(2.5, -60.0, -9.5) follow_player=None follow_entity=None stop=0.45 path_len=11 path_target=(2, -60, -10) physics=True ground=False vy=-3.23 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:40,573 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,573 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.11,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,574 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,577 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,577 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,577 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.12,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,578 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,579 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,579 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,579 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,617 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,617 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.16,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,617 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,618 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,625 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,625 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.19,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,625 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,628 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,628 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,629 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.20,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,629 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,630 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,630 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,630 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,665 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,666 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.24,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,666 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,667 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,672 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,673 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.26,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,673 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,676 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,676 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,676 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.27,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,677 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,677 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,678 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,678 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,715 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,716 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.30,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,716 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,717 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,722 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,723 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.32,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,723 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,727 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,727 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,728 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.33,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,728 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,729 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,729 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,729 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,760 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,761 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.36,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,761 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,762 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,767 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,768 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.38,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,768 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,770 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,771 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,771 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.38,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,772 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,772 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,772 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,773 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,815 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,816 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.41,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,816 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,816 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,822 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,823 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.42,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,823 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,826 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,827 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,827 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.43,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,828 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,828 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,828 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,829 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,865 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,866 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.45,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,866 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,866 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,872 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,873 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.47,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,873 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,877 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,878 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,878 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.47,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,878 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:40,879 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,880 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.48,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,880 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,880 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:40,915 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,915 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.49,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:40,915 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:40,918 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:40,919 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,919 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.50,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:40,923 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:40,923 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.50,-0.50) blocked_ticks=2 grounded=False
+2026-05-31 01:06:40,924 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:41,915 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:45,605 INFO botc.minecraft: queued console command ctrl_bot RBot60792 status
+2026-05-31 01:06:45,616 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.51,-0.50) blocked_ticks=3 grounded=False
+2026-05-31 01:06:45,617 DEBUG botc.minecraft: dequeued bot action !ctrl_bot sender=None remaining_actions=0
+2026-05-31 01:06:45,617 INFO botc.minecraft: movement debug reset movement navigation task=goto reason=physics collision blocked_ticks=3
+2026-05-31 01:06:45,618 DEBUG botc.minecraft: executing bot action !ctrl_bot args=RBot60792 status
+2026-05-31 01:06:45,618 DEBUG botc.minecraft: parsed args message=RBot60792 status args=['RBot60792', 'status']
+2026-05-31 01:06:45,619 INFO botc.minecraft: queued child bot action bot=RBot60792 owner= op=status args= queue_size=1 ready=True last_error=none
+2026-05-31 01:06:45,619 INFO botc.minecraft: queued ctrl_bot operation bot=RBot60792 op=status sender=None
+2026-05-31 01:06:45,619 DEBUG botc.minecraft: bot action !ctrl_bot completed in 0.001s result=Queued status for RBot60792.
+2026-05-31 01:06:45,619 INFO botc.minecraft: console command ctrl_bot result: Queued status for RBot60792.
+2026-05-31 01:06:45,620 INFO botc.minecraft: movement debug task=None bot_pos=(-5.5, -61.0, -0.5) target=None follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=True vy=0.00 chunks=9 entities=players=1/1 [id=16149 name='RBot60792' uuid=a27fbcf2 pos=(2.5, -63.0, -0.5)] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:45,620 INFO botc.minecraft: executing child bot action bot=RBot60792 owner= op=status args=
+2026-05-31 01:06:45,621 DEBUG botc.minecraft: parsed args message= args=[]
+2026-05-31 01:06:45,621 DEBUG botc.minecraft: execute_bot_action kind=status parsed_args=[]
+2026-05-31 01:06:45,621 INFO botc.minecraft: completed child bot action bot=RBot60792 op=status elapsed=0.001s result=BotC pos=(1.6683504743152295, -62.87984266759505, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:45,621 INFO botc.minecraft: movement debug task=goto bot_pos=(1.6683504743152295, -62.87984266759505, -0.5) target=(2.5, -60.0, -9.5) follow_player=None follow_entity=None stop=0.45 path_len=0 path_target=None physics=True ground=False vy=-3.64 chunks=9 entities=players=0/0 [no tracked players] mapped_names=[RBot60792,Root60792,awndawd]
+2026-05-31 01:06:45,623 INFO botc.minecraft: movement debug A* planned start=(1, -63, -1) goal=(2, -60, -10) tolerance=0 path_len=11 chunks=9
+2026-05-31 01:06:45,624 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,624 INFO botc.minecraft: movement debug physics collision probe blocked next=(1.67,-66.52,-0.50) blocked_ticks=1 grounded=False
+2026-05-31 01:06:45,624 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,625 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,625 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,625 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,625 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,625 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,626 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,626 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,626 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,626 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,626 DEBUG botc.minecraft: remembered outbound echo guard entries=6 text=RBot60792: BotC pos=(1.6683504743152295, -62.87984266759505, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:45,626 DEBUG botc.minecraft: sending reply kind=status target=None len=127 text=RBot60792: BotC pos=(1.6683504743152295, -62.87984266759505, -0.5) hp=20.0 food=20 hotbar=0 inventory=0 window=None container=0
+2026-05-31 01:06:45,627 WARNING botc.minecraft: cannot private-reply without sender; sending public fallback
+2026-05-31 01:06:45,627 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,627 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,627 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,627 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,628 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,628 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,628 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,628 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,628 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,629 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,629 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,629 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,629 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,629 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,630 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,631 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,631 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,631 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,631 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,632 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,632 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,632 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,632 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,633 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,633 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,633 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,633 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,634 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,634 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,634 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,634 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,634 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,635 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,636 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,637 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,638 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,638 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,638 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,638 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,638 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,639 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,640 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,641 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,642 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,642 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,642 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,642 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,642 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,643 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,643 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,643 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,643 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,644 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,644 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,644 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,644 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,645 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,646 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,646 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,646 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,646 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,646 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,647 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,647 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,647 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,647 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,647 INFO botc.minecraft: shutdown requested
+2026-05-31 01:06:45,648 INFO botc.minecraft: movement debug path step target=(2.5, -60.0, -9.5) waypoint=(0.5, -62.0, -0.5) distance=9.49 step_distance=1.46 path_len=11 physics=True chunks=9
+2026-05-31 01:06:45,648 INFO botc.minecraft: movement debug physics step budget empty target=(0.5, -62.0, -0.5)
+2026-05-31 01:06:45,648 INFO botc.minecraft: sent /logout before disconnect for root bot
+2026-05-31 01:06:45,648 INFO botc.minecraft: sent /logout before disconnect for child bot RBot60792
+2026-05-31 01:06:45,648 INFO botc.minecraft: closed connection for child bot RBot60792
+2026-05-31 01:06:45,648 INFO botc.minecraft: closed connection for root bot
