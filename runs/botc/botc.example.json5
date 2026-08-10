@@ -1,0 +1,57 @@
+{
+  // Minecraft root bot. Keep the copied botc.json5 private.
+  minecraft: {
+    host: "lblt.xyz",
+    port: 25565,
+    username: "bot751225",
+    password: "replace-me",
+    entry_flow: "lblt", // lblt, direct, or pve
+    minecraft_version: "1.21.11",
+    use_srv: true,
+    operators: [],
+  },
+
+  deepseek: {
+    api_key: "~/key-1.api-key",
+    model: "deepseek-chat",
+  },
+
+  runtime: {
+    timeout: 10.0,
+    reconnect_delay: 5.0,
+    once: false,
+    debug: false,
+  },
+
+  // HTTP remains loopback-only. The database path is relative to this file.
+  http: {
+    enabled: true,
+    host: "127.0.0.1",
+    port: 38473,
+    admin_token: "replace-with-a-long-random-token",
+    db: "./tmp/botc_http.sqlite3",
+  },
+
+  // Used by: python scripts/botc_mcp.py serve --config botc.json5
+  mcp: {
+    base_url: "http://127.0.0.1:38473",
+    // Used by stdio and explicit fixed mode only.
+    token: "",
+    timeout: 30.0,
+    transport: "streamable-http",
+    authorization_mode: "client-token", // client-token or fixed
+    host: "127.0.0.1",
+    port: 8766,
+    resource_server_url: "http://127.0.0.1:8766/mcp",
+    // Metadata only: BotC does not provide OAuth discovery or token issuance.
+    issuer_url: "https://replace-with-your-auth-issuer.example/",
+    expose_admin_tools: false,
+    // For a reverse proxy, also add its exact Host and "hostname:*".
+    allowed_hosts: ["127.0.0.1:*", "localhost:*", "[::1]:*"],
+    allowed_origins: ["http://127.0.0.1:*", "http://localhost:*"],
+  },
+
+  logging: {
+    level: "INFO",
+  },
+}

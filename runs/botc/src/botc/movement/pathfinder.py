@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import heapq
 import math
+import os
 from typing import Any
 
 from pymcclient import get_compute_bridge
@@ -12,6 +13,7 @@ from pymcclient.world_helpers import is_passable, is_solid_floor
 
 
 BlockPos = tuple[int, int, int]
+ENABLE_JAVA_PATHFINDING_ENV = "BOTC_ENABLE_JAVA_PATHFINDING"
 
 
 def center_feet(position: BlockPos) -> tuple[float, float, float]:
@@ -56,17 +58,18 @@ class BotAStarPathfinder:
         *,
         goal_tolerance: int = 0,
     ) -> list[BlockPos]:
-        java_path = get_compute_bridge().find_path(
-            self.client,
-            center_feet(start),
-            center_feet(goal),
-            goal_tolerance=goal_tolerance,
-            max_nodes=self.options.max_nodes,
-            horizontal_limit=self.options.horizontal_limit,
-            vertical_resolve_range=self.options.vertical_resolve_range,
-        )
-        if java_path is not None:
-            return [(math.floor(x), math.floor(y), math.floor(z)) for x, y, z in java_path]
+        if os.environ.get(ENABLE_JAVA_PATHFINDING_ENV, "").lower() in {"1", "true", "yes", "on"}:
+            java_path = get_compute_bridge().find_path(
+                self.client,
+                center_feet(start),
+                center_feet(goal),
+                goal_tolerance=goal_tolerance,
+                max_nodes=self.options.max_nodes,
+                horizontal_limit=self.options.horizontal_limit,
+                vertical_resolve_range=self.options.vertical_resolve_range,
+            )
+            if java_path is not None:
+                return [(math.floor(x), math.floor(y), math.floor(z)) for x, y, z in java_path]
         if not self.available():
             return []
         start_y = self.stand_y(*start)
@@ -172,6 +175,7 @@ class BotAStarPathfinder:
                         best = (nx, ny, nz)
         return best
 
+
     def nearest_stand_y(self, x: int, y: int, z: int, *, radius: int = 3) -> BlockPos | None:
         best: BlockPos | None = None
         best_dist = 1.0e9
@@ -189,6 +193,13 @@ class BotAStarPathfinder:
                         best = (x + ox, sy, z + oz)
             if best is not None:
                 return best
+        return None
+
+    def surface_stand_y(self, x: int, z: int) -> int | None:
+        """Highest standable level of the column (the walkable surface)."""
+        for yy in range(320, -65, -1):
+            if self.can_stand_at(x, yy, z):
+                return yy
         return None
 
     def stand_y(self, x: int, y: int, z: int) -> int | None:
@@ -225,8 +236,18 @@ class BotAStarPathfinder:
             math.floor(z),
         )
 
+    # Player half-width. Samples must reach the true bounding-box edge: a probe
+    # radius of 0.29 let descending moves clip ~7mm into step blocks, which the
+    # server rejects with a position correction (rubber-band on step-down).
+    PLAYER_HALF_WIDTH = 0.3
+
     def physics_clear_at(self, x: float, y: float, z: float) -> bool:
-        for ox, oz in ((0.0, 0.0), (0.29, 0.0), (-0.29, 0.0), (0.0, 0.29), (0.0, -0.29)):
+        r = self.PLAYER_HALF_WIDTH
+        for ox, oz in (
+            (0.0, 0.0),
+            (r, 0.0), (-r, 0.0), (0.0, r), (0.0, -r),
+            (r, r), (r, -r), (-r, r), (-r, -r),
+        ):
             if not self.body_clear_at(x + ox, y, z + oz):
                 return False
         return True
@@ -256,10 +277,34 @@ class BotAStarPathfinder:
         return True
 
     def physics_ground_y(self, x: float, y: float, z: float) -> int | None:
+        """Highest standable level under any part of the player's bounding box.
+
+        Sampling only the centre column lets the bot "fall" beside a wall its
+        own bounding box is resting on; the probe then rejects every move and
+        navigation deadlocks. Vanilla supports the player on any overlapped
+        block, so sample the box corners too.
+        """
+
         best: int | None = None
-        for yy in range(math.floor(y), math.floor(y) - 9, -1):
-            sy = self.stand_y(math.floor(x), yy, math.floor(z))
-            if sy is not None and float(sy) <= y + 0.08:
-                if best is None or sy > best:
-                    best = sy
+        r = self.PLAYER_HALF_WIDTH
+        columns = {(math.floor(x + ox), math.floor(z + oz)) for ox, oz in ((0.0, 0.0), (r, r), (r, -r), (-r, r), (-r, -r))}
+        for cx, cz in columns:
+            for yy in range(math.floor(y), math.floor(y) - 9, -1):
+                sy = self.stand_y(cx, yy, cz)
+                if sy is not None and float(sy) <= y + 0.08:
+                    if best is None or sy > best:
+                        best = sy
+                    break
         return best
+
+
+# Public compatibility names now resolve to pymcclient's maintained movement
+# implementation. The legacy definitions remain in this file so existing
+# source references and monkeypatch paths continue to resolve.
+from pymcclient.movement.pathfinder import (  # noqa: E402
+    AStarOptions as AStarOptions,
+    AStarPathState as AStarPathState,
+    AStarPathfinder as BotAStarPathfinder,
+    BlockPos as BlockPos,
+    center_feet as center_feet,
+)

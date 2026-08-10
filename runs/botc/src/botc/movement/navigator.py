@@ -98,6 +98,9 @@ class MovementNavigator:
         pathfinder_factory: Callable[[Any], BotAStarPathfinder] = BotAStarPathfinder,
     ) -> bool:
         if not clear_on_arrival:
+            observation = self.observation(client)
+            if observation.server is not None and distance_3d(observation.server, target) > stop_distance + 0.5:
+                return False
             return True
         origin = self.arrival_origin(client)
         if origin is None or distance_3d(origin, target) > stop_distance:
@@ -124,9 +127,20 @@ class MovementNavigator:
     ) -> float:
         now = time.monotonic() if now is None else now
         previous = physics.last_step_time
-        physics.last_step_time = now
         if previous <= 0.0:
+            physics.last_step_time = now
             return 0.0
-        elapsed = max(0.0, min(now - previous, tick_seconds))
+        elapsed = now - previous
+        if elapsed < tick_seconds:
+            return 0.0
+        physics.last_step_time = now
+        elapsed = min(elapsed, tick_seconds)
         budget = configured_speed * (elapsed / tick_seconds)
         return 0.0 if budget < 0.005 else budget
+
+
+from pymcclient.movement import (  # noqa: E402
+    MovementNavigator as MovementNavigator,
+    MovementObservation as MovementObservation,
+    distance_3d as distance_3d,
+)

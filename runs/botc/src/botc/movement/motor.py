@@ -23,6 +23,8 @@ class MovementPhysicsState:
     pause_until: float = 0.0
     last_position: tuple[float, float, float] | None = None
     last_step_time: float = 0.0
+    sync_repeat_count: int = 0
+    last_sync_time: float = 0.0
     follow_entity_missing_since: float = 0.0
     last_debug_log: float = 0.0
 
@@ -42,6 +44,11 @@ class MovementPhysicsState:
         self.pause_until = 0.0
         self.last_position = None
         self.last_step_time = time.monotonic()
+        self.sync_repeat_count = 0
+        self.last_sync_time = 0.0
         self.follow_entity_missing_since = 0.0
         self.last_debug_log = 0.0
         self.reset_navigation()
+
+
+from pymcclient.movement import MovementPhysicsState as MovementPhysicsState  # noqa: E402
